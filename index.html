@@ -41,21 +41,6 @@
     animation: none;
     transform: none;
   }
-  .layer.still {
-    animation: none;
-    transform: none;
-  }
-  .kb0 { animation: kb0 9s ease-out forwards; }
-  .kb1 { animation: kb1 9s ease-out forwards; }
-  .kb2 { animation: kb2 9s ease-out forwards; }
-  .kb3 { animation: kb3 9s ease-out forwards; }
-  @keyframes kb0 { from { transform: scale(1.06); transform-origin: 30% 35%; } to { transform: scale(1.16); transform-origin: 30% 35%; } }
-  @keyframes kb1 { from { transform: scale(1.06); transform-origin: 70% 40%; } to { transform: scale(1.16); transform-origin: 70% 40%; } }
-  @keyframes kb2 { from { transform: scale(1.08); transform-origin: 50% 80%; } to { transform: scale(1.18); transform-origin: 50% 80%; } }
-  @keyframes kb3 { from { transform: scale(1.05); transform-origin: 40% 20%; } to { transform: scale(1.14); transform-origin: 40% 20%; } }
-  @media (prefers-reduced-motion: reduce) {
-    .kb0, .kb1, .kb2, .kb3 { animation: none; }
-  }
   #vignette {
     position: absolute;
     inset: 0;
@@ -540,9 +525,7 @@ function showImage(item) {
   const outgoing = pics[front];
   const reveal = () => {
     if (token !== showToken) return;
-    const portrait = incoming.naturalHeight > incoming.naturalWidth;
-    const framed = item.fit === "contain" || portrait;
-    incoming.className = framed ? "layer on full" : (item.label ? "layer on still" : "layer on kb" + (index % 4));
+    incoming.className = "layer on full";
     incoming.alt = item.label || "";
     outgoing.classList.remove("on");
     front = back;
@@ -563,7 +546,7 @@ function showVideo(item) {
   aside.pause();
   pics[front].classList.remove("on");
   if (voiceOn) voice.pause();
-  clip.className = "layer on";
+  clip.className = "layer on full";
   clip.playbackRate = speed();
   clip.src = item.src;
   clip.play().catch(() => go(index + 1));

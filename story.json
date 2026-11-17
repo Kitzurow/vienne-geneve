@@ -186,8 +186,7 @@
           "src": "media/photos/20260604_111023.jpg",
           "ms": 3400,
           "label": "Michaelerplatz",
-          "note": "Un fiacre devant la Hofburg",
-          "say": "media/voix/lieux/20260604_111023.mp3?v=court"
+          "note": "Un fiacre devant la Hofburg"
         },
         {
           "type": "image",
@@ -247,8 +246,7 @@
           "src": "media/photos/20260604_122151.jpg",
           "ms": 3400,
           "label": "Église Maria vom Siege",
-          "note": "Friedrich von Schmidt, architecte",
-          "say": "media/voix/lieux/20260604_122151.mp3?v=court"
+          "note": "Friedrich von Schmidt, architecte"
         },
         {
           "type": "image",
@@ -268,16 +266,14 @@
           "src": "media/photos/20260604_133318.jpg",
           "ms": 3400,
           "label": "Belvédère supérieur",
-          "note": "Le bassin et le palais",
-          "say": "media/voix/lieux/20260604_133318.mp3?v=court"
+          "note": "Le bassin et le palais"
         },
         {
           "type": "image",
           "src": "media/photos/20260604_133440.jpg",
           "ms": 3400,
           "label": "Grille du Belvédère",
-          "note": "Les lions aux armes impériales",
-          "say": "media/voix/lieux/20260604_133440.mp3?v=court"
+          "note": "Les lions aux armes impériales"
         },
         {
           "type": "image",
@@ -294,8 +290,7 @@
           "src": "media/photos/20260604_140916.jpg",
           "ms": 3400,
           "label": "Jardins du Belvédère",
-          "note": "Les sphinx, face à Vienne",
-          "say": "media/voix/lieux/20260604_140916.mp3?v=court"
+          "note": "Les sphinx, face à Vienne"
         },
         {
           "type": "image",
@@ -475,16 +470,14 @@
           "src": "media/photos/20260604_143617.jpg",
           "ms": 3400,
           "label": "Salle de marbre du Belvédère",
-          "note": "Plafond de Carlo Innocenzo Carlone",
-          "say": "media/voix/lieux/20260604_143617.mp3?v=court"
+          "note": "Plafond de Carlo Innocenzo Carlone"
         },
         {
           "type": "image",
           "src": "media/photos/20260604_143651.jpg",
           "ms": 2200,
           "label": "Jardins du Belvédère",
-          "note": "Vus depuis le palais",
-          "say": "media/voix/lieux/20260604_143651.mp3?v=court"
+          "note": "Vus depuis le palais"
         },
         {
           "type": "image",
@@ -514,8 +507,7 @@
           "src": "media/photos/20260604_145229.jpg",
           "ms": 3400,
           "label": "Jardins du Belvédère",
-          "note": "Depuis une fenêtre du palais",
-          "say": "media/voix/lieux/20260604_145229.mp3?v=court"
+          "note": "Depuis une fenêtre du palais"
         },
         {
           "type": "image",
@@ -610,8 +602,7 @@
           "src": "media/photos/20260605_081536.jpg",
           "ms": 3200,
           "label": "Cathédrale Saint-Étienne",
-          "note": "La façade ouest",
-          "say": "media/voix/lieux/20260605_081536.mp3?v=court"
+          "note": "La façade ouest"
         },
         {
           "type": "image",
@@ -623,8 +614,7 @@
           "src": "media/photos/20260605_082203.jpg",
           "ms": 3400,
           "label": "Cathédrale Saint-Étienne",
-          "note": "La nef",
-          "say": "media/voix/lieux/20260605_082203.mp3?v=court"
+          "note": "La nef"
         },
         {
           "type": "image",
@@ -749,16 +739,14 @@
           "src": "media/photos/20260605_104341.jpg",
           "ms": 3400,
           "label": "Schönbrunn",
-          "note": "Un salon des appartements",
-          "say": "media/voix/lieux/20260605_104341.mp3?v=court"
+          "note": "Un salon des appartements"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_110203.jpg",
           "ms": 3400,
           "label": "Schönbrunn",
-          "note": "La cour d'honneur",
-          "say": "media/voix/lieux/20260605_110203.mp3?v=court"
+          "note": "La cour d'honneur"
         },
         {
           "type": "video",
@@ -790,8 +778,7 @@
           "src": "media/photos/20260605_121257.jpg",
           "ms": 2200,
           "label": "Schönbrunn — fontaine de Neptune",
-          "note": "Neptune, Thétis et les tritons",
-          "say": "media/voix/lieux/20260605_121257.mp3?v=court"
+          "note": "Neptune, Thétis et les tritons"
         },
         {
           "type": "video",
@@ -802,8 +789,7 @@
           "type": "image",
           "src": "media/photos/20260605_121523.jpg",
           "ms": 3400,
-          "label": "Schönbrunn — fontaine de Neptune",
-          "say": "media/voix/lieux/20260605_121523.mp3?v=court"
+          "label": "Schönbrunn — fontaine de Neptune"
         },
         {
           "type": "image",
@@ -845,8 +831,7 @@
           "src": "media/photos/20260605_122952.jpg",
           "ms": 3400,
           "label": "Schönbrunn — la Gloriette",
-          "note": "1775, au sommet du parc",
-          "say": "media/voix/lieux/20260605_122952.mp3?v=court"
+          "note": "1775, au sommet du parc"
         },
         {
           "type": "image",
@@ -868,24 +853,21 @@
           "src": "media/photos/20260605_130221.jpg",
           "ms": 3400,
           "label": "Schönbrunn",
-          "note": "La roseraie",
-          "say": "media/voix/lieux/20260605_130221.mp3?v=court"
+          "note": "La roseraie"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_130729.jpg",
           "ms": 3400,
           "label": "Schönbrunn — la Palmenhaus",
-          "note": "La grande serre",
-          "say": "media/voix/lieux/20260605_130729.mp3?v=court"
+          "note": "La grande serre"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_134331.jpg",
           "ms": 3400,
           "label": "Opéra d'État de Vienne",
-          "note": "Bâti de 1861 à 1869",
-          "say": "media/voix/lieux/20260605_134331.mp3?v=court"
+          "note": "Bâti de 1861 à 1869"
         },
         {
           "type": "image",
@@ -899,8 +881,7 @@
           "type": "image",
           "src": "media/photos/20260605_140705.jpg",
           "ms": 3400,
-          "label": "Opéra d'État de Vienne",
-          "say": "media/voix/lieux/20260605_140705.mp3?v=court"
+          "label": "Opéra d'État de Vienne"
         },
         {
           "type": "image",
@@ -996,16 +977,14 @@
           "src": "media/photos/20260605_165639.jpg",
           "ms": 3400,
           "label": "Hofburg — la Nouvelle Aile",
-          "note": "Heldenplatz",
-          "say": "media/voix/lieux/20260605_165639.mp3?v=court"
+          "note": "Heldenplatz"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_170006.jpg",
           "ms": 3400,
           "label": "Burggarten",
-          "note": "Le jardin de la Hofburg",
-          "say": "media/voix/lieux/20260605_170006.mp3?v=court"
+          "note": "Le jardin de la Hofburg"
         },
         {
           "type": "image",
@@ -1042,32 +1021,28 @@
           "src": "media/photos/20260605_174256.jpg",
           "ms": 3400,
           "label": "Carmen, de Bizet",
-          "note": "La distribution du 5 juin 2026",
-          "say": "media/voix/lieux/20260605_174256.mp3?v=court"
+          "note": "La distribution du 5 juin 2026"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_180644.jpg",
           "ms": 3400,
           "label": "Opéra d'État de Vienne",
-          "note": "La salle, avant Carmen",
-          "say": "media/voix/lieux/20260605_180644.mp3?v=court"
+          "note": "La salle, avant Carmen"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_180653.jpg",
           "ms": 1400,
           "label": "Opéra d'État de Vienne",
-          "note": "Le rideau de Carmen",
-          "say": "media/voix/lieux/20260605_180653.mp3?v=court"
+          "note": "Le rideau de Carmen"
         },
         {
           "type": "image",
           "src": "media/photos/20260605_180751.jpg",
           "ms": 3400,
           "label": "Opéra d'État de Vienne",
-          "note": "La salle",
-          "say": "media/voix/lieux/20260605_180751.mp3?v=court"
+          "note": "La salle"
         },
         {
           "type": "image",
@@ -1154,8 +1129,7 @@
           "src": "media/photos/20260606_091740.jpg",
           "ms": 1400,
           "label": "Église Saint-Charles-Borromée",
-          "note": "Le maître-autel",
-          "say": "media/voix/lieux/20260606_091740.mp3?v=court"
+          "note": "Le maître-autel"
         },
         {
           "type": "image",
@@ -1175,8 +1149,7 @@
           "src": "media/photos/20260606_100315.jpg",
           "ms": 3400,
           "label": "Heldenplatz — l'archiduc Charles",
-          "note": "L'Hôtel de ville au fond",
-          "say": "media/voix/lieux/20260606_100315.mp3?v=court"
+          "note": "L'Hôtel de ville au fond"
         },
         {
           "type": "image",
@@ -1346,8 +1319,7 @@
           "src": "media/photos/20260606_144605.jpg",
           "ms": 3400,
           "label": "Hofburg — la Nouvelle Aile",
-          "note": "Heldenplatz",
-          "say": "media/voix/lieux/20260606_144605.mp3?v=court"
+          "note": "Heldenplatz"
         },
         {
           "type": "image",
@@ -2023,8 +1995,7 @@
           "src": "media/photos/20260613_120747.jpg",
           "ms": 3400,
           "label": "Fuscher Törl, 2 439 m",
-          "note": "Le belvédère",
-          "say": "media/voix/lieux/20260613_120747.mp3?v=court"
+          "note": "Le belvédère"
         },
         {
           "type": "image",
