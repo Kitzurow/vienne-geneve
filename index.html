@@ -129,19 +129,19 @@
   }
   #bar {
     position: relative; grid-column: 1 / -1; grid-row: 2; z-index: 8;
-    display: flex; align-items: center; gap: .7rem;
+    display: flex; align-items: center; flex-wrap: wrap; gap: .7rem;
     padding: .7rem 1rem .85rem;
     background: #070707; border-top: 1px solid var(--line);
     font-family: "Segoe UI", sans-serif; opacity: 0; pointer-events: none;
   }
-  body.started #bar { pointer-events: auto; }
-  body.ui #bar, body.paused #bar { opacity: 1; }
+  body.started #bar { opacity: 1; pointer-events: auto; }
   #play {
     width: 2.3rem; height: 2.3rem; border: 1px solid var(--line); border-radius: 50%; flex: none;
   }
-  #where { flex: none; min-width: 9rem; font-size: .8rem; }
-  #where small { display: block; color: var(--dim); letter-spacing: .12em; text-transform: uppercase; font-size: .64rem; }
-  #scrub { flex: 1; accent-color: var(--paper); min-width: 3rem; }
+  #where { flex: 1 1 8rem; min-width: 0; font-size: .8rem; }
+  #where small, #where span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #where small { color: var(--dim); letter-spacing: .12em; text-transform: uppercase; font-size: .64rem; }
+  #scrub { flex: 2 1 8rem; accent-color: var(--paper); min-width: 6rem; }
   #count, .toggle, #tempo { flex: none; font-size: .74rem; letter-spacing: .06em; color: var(--dim); }
   .toggle.on, #tempo { color: var(--paper); }
   #days {
@@ -180,7 +180,6 @@
   }
   @media (max-width: 720px) {
     #end .figures, #end .pair { grid-template-columns: 1fr 1fr; }
-    #where { display: none; }
   }
 </style>
 </head>
@@ -245,7 +244,10 @@ let flat = [];
 let index = 0;
 let playing = false;
 let front = 0;
+let frame = 0;
+let shown = -1;
 let timer = 0;
+const ahead = new Image();
 const speeds = [1, 1.5, 2];
 let speedIndex = 0;
 let readSize = Number(localStorage.getItem("v2-read")) || 1.18;
@@ -333,29 +335,70 @@ function showBadge(item) {
   badge.classList.add("show");
 }
 
+function preload(next) {
+  const item = flat[next];
+  if (item && item.type === "image") ahead.src = item.src;
+}
+function arm(item) {
+  clearTimeout(timer);
+  const ms = (item.ms || 4600) / speeds[speedIndex];
+  timer = setTimeout(() => { if (playing && shown === index) go(index + 1); }, ms);
+}
 function showImage(item) {
+  const token = ++frame;
   clip.pause();
   clip.classList.remove("on");
+  const current = pics[front];
+  if (current.dataset.src === item.src && current.classList.contains("on") && current.complete) {
+    shown = index;
+    if (playing) arm(item);
+    preload(index + 1);
+    return;
+  }
   const incoming = pics[1 - front];
   const outgoing = pics[front];
-  incoming.onload = () => {
+  let revealed = false;
+  const reveal = () => {
+    if (revealed || token !== frame) return;
+    revealed = true;
     incoming.classList.add("on");
     outgoing.classList.remove("on");
-    front = 1 - front;
+    front = pics.indexOf(incoming);
+    shown = index;
+    if (playing) arm(item);
+    preload(index + 1);
   };
   incoming.alt = item.label || "";
+  incoming.dataset.src = item.src;
+  incoming.onload = reveal;
+  incoming.onerror = () => { if (token === frame && playing) go(index + 1); };
   incoming.src = item.src;
+  if (incoming.complete && incoming.naturalWidth) reveal();
 }
 
 function showVideo(item) {
+  const token = ++frame;
   showBadge(null);
-  pics[front].classList.remove("on");
+  pics.forEach((pic) => pic.classList.remove("on"));
   clip.classList.add("on");
   clip.playbackRate = speeds[speedIndex];
+  let began = false;
+  const leave = () => {
+    if (token !== frame || !playing) return;
+    frame += 1;
+    go(index + 1);
+  };
+  clip.oncanplay = () => {
+    if (began || token !== frame) return;
+    began = true;
+    shown = index;
+    clip.play().catch(() => leave());
+  };
+  clip.onended = leave;
+  clip.onerror = leave;
   clip.src = item.src;
-  clip.play().catch(() => go(index + 1));
+  clip.load();
 }
-clip.addEventListener("ended", () => { if (playing) go(index + 1); });
 
 function showEnd() {
   playing = false;
@@ -395,11 +438,7 @@ function go(nextIndex) {
   });
   showBadge(item.type === "image" ? item : null);
   if (item.type === "video") showVideo(item);
-  else {
-    showImage(item);
-    const ms = (item.ms || 4600) / speeds[speedIndex];
-    timer = setTimeout(() => { if (playing) go(index + 1); }, ms);
-  }
+  else showImage(item);
   setMusic(item.day);
 }
 
@@ -420,10 +459,7 @@ function setPlaying(value) {
   const item = flat[index];
   if (!item) return;
   if (item.type === "video") clip.play().catch(() => {});
-  else {
-    const ms = (item.ms || 4600) / speeds[speedIndex];
-    timer = setTimeout(() => go(index + 1), ms);
-  }
+  else if (shown === index) arm(item);
 }
 
 function bars(host, rows, klass) {
@@ -597,10 +633,7 @@ tempoBtn.addEventListener("click", () => {
   speedIndex = (speedIndex + 1) % speeds.length;
   tempoBtn.textContent = String(speeds[speedIndex]).replace(".", ",") + "×";
   clip.playbackRate = speeds[speedIndex];
-  if (playing && flat[index] && flat[index].type === "image") {
-    clearTimeout(timer);
-    timer = setTimeout(() => go(index + 1), (flat[index].ms || 4600) / speeds[speedIndex]);
-  }
+  if (playing && shown === index && flat[index] && flat[index].type === "image") arm(flat[index]);
 });
 textBtn.addEventListener("click", () => {
   document.body.classList.toggle("text");
@@ -688,6 +721,7 @@ fetch("story.json", { cache: "no-store" })
     scrub.max = String(Math.max(0, flat.length - 1));
     const first = flat.find((item) => item.type === "image");
     if (first) {
+      picA.dataset.src = first.src;
       picA.src = first.src;
       picA.classList.add("on");
     }
