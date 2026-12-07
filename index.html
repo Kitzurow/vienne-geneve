@@ -138,21 +138,38 @@
   }
   #bar {
     position: relative; grid-column: 1 / -1; grid-row: 2; z-index: 8;
-    display: flex; align-items: center; flex-wrap: wrap; gap: .7rem;
-    padding: .7rem 1rem .85rem;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center; column-gap: 0;
     background: #070707; border-top: 1px solid var(--line);
     font-family: "Segoe UI", sans-serif; opacity: 0; pointer-events: none;
   }
+  body.text #bar { grid-template-columns: minmax(0, 1fr) minmax(18rem, 34rem); }
   body.started #bar { opacity: 1; pointer-events: auto; }
+  #bar-main, #bar-tools {
+    display: flex; align-items: center; gap: .7rem; min-width: 0;
+    padding: .6rem 1rem .75rem;
+  }
+  #bar-tools { justify-content: flex-end; }
+  body.text #bar-tools { border-left: 1px solid var(--line); justify-content: space-between; }
   #play {
     width: 2.3rem; height: 2.3rem; border: 1px solid var(--line); border-radius: 50%; flex: none;
   }
-  #where { flex: 1 1 8rem; min-width: 0; font-size: .8rem; }
+  body.reading #play { border-color: var(--paper); }
+  #where { flex: 0 1 8.5rem; min-width: 0; font-size: .8rem; }
   #where small, #where span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   #where small { color: var(--dim); letter-spacing: .12em; text-transform: uppercase; font-size: .64rem; }
-  #scrub { flex: 2 1 8rem; accent-color: var(--paper); min-width: 6rem; }
-  #count, .toggle, #tempo { flex: none; font-size: .74rem; letter-spacing: .06em; color: var(--dim); }
+  #scrub {
+    flex: 1 1 auto; min-width: 4rem; width: auto; height: 1.15rem; margin: 0;
+    accent-color: var(--paper); background: transparent;
+  }
+  #count, .toggle, #tempo, #hold { flex: none; font-size: .74rem; letter-spacing: .06em; color: var(--dim); }
   .toggle.on, #tempo { color: var(--paper); }
+  #hold { display: none; letter-spacing: .12em; text-transform: uppercase; color: var(--paper); }
+  body.reading #hold { display: inline; }
+  #full {
+    flex: none; border: 1px solid var(--paper); color: var(--paper);
+    padding: .38rem .7rem; letter-spacing: .12em; text-transform: uppercase; font-size: .68rem;
+  }
   #days {
     position: fixed; top: 0; right: 0; bottom: 0; z-index: 9;
     width: min(22rem, 100%); margin: 0; padding: 1rem 1rem 5rem; list-style: none;
@@ -184,7 +201,8 @@
       border-left: 0; border-top: 1px solid var(--line);
       padding: .8rem 1rem 1rem;
     }
-    body.text #bar { grid-row: 3; }
+    body.text #bar { grid-row: 3; grid-template-columns: minmax(0, 1fr); }
+    body.text #bar-tools { border-left: 0; justify-content: flex-start; padding-top: 0; }
     #journal-place { font-size: 1.35rem; }
   }
   @media (max-width: 720px) {
@@ -210,15 +228,20 @@
   <p id="writing"></p>
 </aside>
 <div id="bar">
-  <button id="play" type="button" aria-label="Lecture">▶</button>
-  <div id="where"><small id="when"></small><span id="place"></span></div>
-  <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Position">
-  <span id="count"></span>
-  <button id="tempo" type="button">1×</button>
-  <button id="smaller" class="toggle" type="button" aria-label="Texte plus petit">A−</button>
-  <button id="larger" class="toggle" type="button" aria-label="Texte plus grand">A+</button>
-  <button id="textBtn" class="toggle on" type="button">Texte</button>
-  <button id="full" class="toggle" type="button">Plein écran</button>
+  <div id="bar-main">
+    <button id="play" type="button" aria-label="Lecture">▶</button>
+    <div id="where"><small id="when"></small><span id="place"></span></div>
+    <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Position">
+    <span id="count"></span>
+    <span id="hold">pause</span>
+  </div>
+  <div id="bar-tools">
+    <button id="tempo" type="button">1×</button>
+    <button id="smaller" class="toggle" type="button" aria-label="Texte plus petit">A−</button>
+    <button id="larger" class="toggle" type="button" aria-label="Texte plus grand">A+</button>
+    <button id="textBtn" class="toggle on" type="button">Texte</button>
+    <button id="full" type="button">Plein écran</button>
+  </div>
 </div>
 </div>
 <div id="end"></div>
@@ -395,6 +418,7 @@ function goToDay(id) {
 function setReading(value) {
   if (reading === value) return;
   reading = value;
+  document.body.classList.toggle("reading", reading);
   const item = flat[index];
   if (!item || !playing) return;
   if (reading) {
@@ -808,8 +832,15 @@ fetch("story.json", { cache: "no-store" })
   });
 
 let resumeRead = 0;
-journal.addEventListener("mouseenter", () => setReading(true));
-journal.addEventListener("mouseleave", () => setReading(false));
+function pointerOnJournal(event) {
+  setReading(Boolean(event.target && event.target.closest && event.target.closest("#journal")));
+}
+document.addEventListener("pointermove", pointerOnJournal);
+journal.addEventListener("pointerenter", () => setReading(true));
+journal.addEventListener("pointerleave", (event) => {
+  if (event.relatedTarget && journal.contains(event.relatedTarget)) return;
+  setReading(false);
+});
 journal.addEventListener("scroll", () => {
   setReading(true);
   clearTimeout(resumeRead);
