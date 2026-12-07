@@ -252,6 +252,11 @@
         },
         {
           "type": "video",
+          "src": "media/videos/20260605_110840.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
           "src": "Discussion/VID-20260605-WA0007.mp4",
           "ms": 0
         },
@@ -268,6 +273,26 @@
         {
           "type": "video",
           "src": "Discussion/VID-20260605-WA0011.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260605_090241.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260605_120343.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260605_121333.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260605_122422.mp4",
           "ms": 0
         }
       ]
@@ -750,6 +775,16 @@
         },
         {
           "type": "video",
+          "src": "media/videos/20260613_112731.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260613_112755.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
           "src": "Discussion/VID-20260613-WA0001.mp4",
           "ms": 0
         },
@@ -757,6 +792,11 @@
           "type": "image",
           "src": "media/photos/IMG-20260613-WA0003.jpg",
           "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260613_201616.mp4",
+          "ms": 0
         },
         {
           "type": "image",
@@ -818,6 +858,21 @@
         {
           "type": "video",
           "src": "Discussion/VID-20260613-WA0015.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260613_110400.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260613_110517.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260613_113658.mp4",
           "ms": 0
         }
       ],
@@ -1439,6 +1494,16 @@
           "type": "video",
           "src": "Discussion/VID-20260619-WA0015.mp4",
           "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260619_103734.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260619_103903.mp4",
+          "ms": 0
         }
       ],
       "ride": {
@@ -1497,6 +1562,11 @@
           "ms": 4600
         },
         {
+          "type": "video",
+          "src": "media/videos/20260620_165515.mp4",
+          "ms": 0
+        },
+        {
           "type": "image",
           "src": "media/photos/IMG-20260620-WA0008.jpg",
           "ms": 4600
@@ -1520,6 +1590,16 @@
           "type": "image",
           "src": "media/photos/IMG-20260620-WA0025.jpg",
           "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260620_164850.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260620_170434.mp4",
+          "ms": 0
         }
       ],
       "ride": {
@@ -1654,6 +1734,11 @@
         {
           "type": "video",
           "src": "Discussion/VID-20260621-WA0024.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "media/videos/20260621_103930.mp4",
           "ms": 0
         }
       ],

@@ -60,7 +60,16 @@
     font-family: "Segoe UI", sans-serif; font-size: .72rem;
     letter-spacing: .16em; text-transform: uppercase; color: var(--dim);
   }
-  #journal-place { margin: .25rem 0 .8rem; font-weight: normal; font-size: 1.7rem; }
+  #journal-place { margin: .25rem 0 .45rem; font-weight: normal; font-size: 1.7rem; }
+  #route, #end .route {
+    display: flex; flex-wrap: wrap; gap: .3rem .15rem; margin: 0 0 .85rem;
+  }
+  #route button, #end .route button {
+    font-family: "Segoe UI", sans-serif; font-size: .68rem; letter-spacing: .03em;
+    color: rgba(244, 239, 230, .38); padding: .15rem .28rem;
+  }
+  #route button.past, #end .route button.past { color: rgba(244, 239, 230, .78); }
+  #route button.now, #end .route button.now { color: var(--paper); }
   #stats {
     margin: 0 0 .55rem;
     font-family: "Segoe UI", sans-serif;
@@ -196,6 +205,7 @@
 <aside id="journal">
   <p id="journal-date"></p>
   <h2 id="journal-place"></h2>
+  <div id="route"></div>
   <p id="stats"></p>
   <p id="writing"></p>
 </aside>
@@ -208,6 +218,7 @@
   <button id="smaller" class="toggle" type="button" aria-label="Texte plus petit">A−</button>
   <button id="larger" class="toggle" type="button" aria-label="Texte plus grand">A+</button>
   <button id="textBtn" class="toggle on" type="button">Texte</button>
+  <button id="full" class="toggle" type="button">Plein écran</button>
 </div>
 </div>
 <div id="end"></div>
@@ -238,6 +249,23 @@ const tempoBtn = document.getElementById("tempo");
 const textBtn = document.getElementById("textBtn");
 const daysEl = document.getElementById("days");
 const jumpBtn = document.getElementById("jump");
+const journal = document.getElementById("journal");
+const routeEl = document.getElementById("route");
+const fullBtn = document.getElementById("full");
+const ROUTE = [
+  ["20260604", "Vienne"],
+  ["20260609", "Hochrindl"],
+  ["20260612", "Grossglockner"],
+  ["20260613", "Hochtor"],
+  ["20260615", "Dolomites"],
+  ["20260616", "Timmelsjoch"],
+  ["20260618", "Zuoz"],
+  ["20260619", "Albula"],
+  ["20260620", "Gothard"],
+  ["20260622", "Furka"],
+  ["20260623", "Forclaz"],
+  ["20260624", "Genève"],
+];
 
 let story = null;
 let flat = [];
@@ -246,6 +274,7 @@ let playing = false;
 let front = 0;
 let frame = 0;
 let shown = -1;
+let reading = false;
 let timer = 0;
 const ahead = new Image();
 const speeds = [1, 1.5, 2];
@@ -335,6 +364,47 @@ function showBadge(item) {
   badge.classList.add("show");
 }
 
+function renderRoute(host, currentId) {
+  if (!host) return;
+  host.replaceChildren();
+  let active = 0;
+  ROUTE.forEach((stop, stopIndex) => {
+    if (stop[0] <= currentId) active = stopIndex;
+  });
+  ROUTE.forEach((stop, stopIndex) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = stop[1];
+    button.className = stopIndex === active ? "now" : stopIndex < active ? "past" : "";
+    button.addEventListener("click", () => goToDay(stop[0]));
+    host.appendChild(button);
+  });
+}
+function goToDay(id) {
+  if (!story) return;
+  const dayIndex = story.days.findIndex((day) => day.id === id);
+  if (dayIndex < 0) return;
+  const jump = flat.findIndex((item) => item.day === dayIndex);
+  document.body.classList.add("started", "ui", "text");
+  playing = true;
+  playBtn.textContent = "❚❚";
+  document.body.classList.remove("paused");
+  cover.classList.add("gone");
+  go(jump < 0 ? 0 : jump);
+}
+function setReading(value) {
+  if (reading === value) return;
+  reading = value;
+  const item = flat[index];
+  if (!item || !playing) return;
+  if (reading) {
+    clearTimeout(timer);
+    if (item.type === "video") clip.pause();
+    return;
+  }
+  if (item.type === "video") clip.play().catch(() => {});
+  else if (shown === index) arm(item);
+}
 function preload(next) {
   const item = flat[next];
   if (item && item.type === "image") ahead.src = item.src;
@@ -342,7 +412,7 @@ function preload(next) {
 function arm(item) {
   clearTimeout(timer);
   const ms = (item.ms || 4600) / speeds[speedIndex];
-  timer = setTimeout(() => { if (playing && shown === index) go(index + 1); }, ms);
+  timer = setTimeout(() => { if (playing && !reading && shown === index) go(index + 1); }, ms);
 }
 function showImage(item) {
   const token = ++frame;
@@ -351,7 +421,7 @@ function showImage(item) {
   const current = pics[front];
   if (current.dataset.src === item.src && current.classList.contains("on") && current.complete) {
     shown = index;
-    if (playing) arm(item);
+    if (playing && !reading) arm(item);
     preload(index + 1);
     return;
   }
@@ -365,7 +435,7 @@ function showImage(item) {
     outgoing.classList.remove("on");
     front = pics.indexOf(incoming);
     shown = index;
-    if (playing) arm(item);
+    if (playing && !reading) arm(item);
     preload(index + 1);
   };
   incoming.alt = item.label || "";
@@ -388,16 +458,19 @@ function showVideo(item) {
     frame += 1;
     go(index + 1);
   };
+  clip.oncanplay = null;
+  clip.onended = null;
+  clip.onerror = null;
+  clip.src = item.src;
+  clip.load();
   clip.oncanplay = () => {
     if (began || token !== frame) return;
     began = true;
     shown = index;
-    clip.play().catch(() => leave());
+    if (!reading) clip.play().catch(() => leave());
   };
   clip.onended = leave;
-  clip.onerror = leave;
-  clip.src = item.src;
-  clip.load();
+  clip.onerror = () => { if (token === frame) leave(); };
 }
 
 function showEnd() {
@@ -428,6 +501,7 @@ function go(nextIndex) {
   placeEl.textContent = day.place;
   document.getElementById("journal-date").textContent = day.date;
   document.getElementById("journal-place").textContent = day.place;
+  renderRoute(routeEl, day.id);
   writingEl.textContent = day.text;
   statsEl.textContent = rideLine(day.ride);
   if (entered) document.getElementById("journal").scrollTop = 0;
@@ -458,6 +532,7 @@ function setPlaying(value) {
   }
   const item = flat[index];
   if (!item) return;
+  if (reading) return;
   if (item.type === "video") clip.play().catch(() => {});
   else if (shown === index) arm(item);
 }
@@ -542,6 +617,7 @@ function renderEnd() {
     <p class="kicker">Le trajet</p>
     <h2>De Vienne à Genève</h2>
     <p class="lead">Les chiffres sont ceux du carnet, jour après jour. Le 10 juin est un jour d’arrêt.</p>
+    <div class="route" id="route-end"></div>
     <div class="figures" id="sum"></div>
     <section><h3>Kilomètres</h3><div id="chart-km"></div></section>
     <section><h3>Kilomètres cumulés</h3><div id="chart-sum"></div></section>
@@ -556,6 +632,7 @@ function renderEnd() {
     <section><h3>Le détail</h3><div id="chart-table"></div></section>
     <p class="fine" id="chart-fine"></p>`;
   endEl.appendChild(sheet);
+  renderRoute(document.getElementById("route-end"), "20260624");
   const cards = [
     [fr(km, 0), "kilomètres à vélo"],
     [hourText(minutes), "passées en selle"],
@@ -730,6 +807,21 @@ fetch("story.json", { cache: "no-store" })
     start.textContent = "Commencer";
   });
 
+let resumeRead = 0;
+journal.addEventListener("mouseenter", () => setReading(true));
+journal.addEventListener("mouseleave", () => setReading(false));
+journal.addEventListener("scroll", () => {
+  setReading(true);
+  clearTimeout(resumeRead);
+  resumeRead = setTimeout(() => { if (!journal.matches(":hover")) setReading(false); }, 1600);
+}, { passive: true });
+fullBtn.addEventListener("click", () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else document.documentElement.requestFullscreen().catch(() => {});
+});
+document.addEventListener("fullscreenchange", () => {
+  fullBtn.textContent = document.fullscreenElement ? "Fenêtre" : "Plein écran";
+});
 document.getElementById("start").addEventListener("click", () => {
   if (!story) return;
   cover.classList.add("gone");
