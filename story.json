@@ -3,590 +3,215 @@
   "subtitle": "Juin 2026",
   "days": [
     {
-      "id": "20260602",
-      "date": "2 juin",
-      "place": "Avant le départ",
-      "voice": "Avant le départ. La carte est sur la table. Vienne d'abord, puis Genève, par les routes de montagne. Le vélo partira dans un carton.",
-      "audio": "media/voix/20260602.mp3?v=fr",
-      "media": [
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192700.jpg",
-          "ms": 3200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192732.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192737.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192804.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192833.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192845.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192902.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192916.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192937.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_192949.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_193002.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_193027.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_193040.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_193052.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260602_193129.jpg",
-          "ms": 2200
-        }
-      ]
-    },
-    {
-      "id": "20260603",
-      "date": "3 juin",
-      "place": "En route",
-      "voice": "Le vélo est dans son carton. Je prends le car pour Vienne. Le voyage, lui, commence demain.",
-      "audio": "media/voix/20260603.mp3?v=fr",
-      "media": [
-        {
-          "type": "image",
-          "src": "media/photos/20260603_082928.jpg",
-          "ms": 3200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260603_082956.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260603_085717.jpg",
-          "ms": 3400
-        }
-      ]
-    },
-    {
       "id": "20260604",
       "date": "Jour 1 · 4 juin",
       "place": "Vienne",
-      "voice": "Premier jour. Vingt-deux heures de car, et me voilà à Vienne. Je sors le vélo du carton, je le remonte. Je reste trois jours pour voir la ville. Des jardins, des églises, le Danube, les musées. Le soir, le vélo dort dans la chambre. Il est prêt.",
-      "audio": "media/voix/20260604.mp3?v=fr",
+      "text": "Bonsoir. Comme chaque année en juin, je suis parti pour une expédition à vélo. J’ai mis le vélo dans un carton et j’ai pris le Flexibus jusqu’à Vienne, en Autriche. De là, je rejoindrai Genève, en Suisse, par les routes de montagne.\n\nAprès vingt-deux heures de voyage, me voilà à Vienne. J’y reste trois jours pour visiter. Je suis agréablement surpris par le charme de la ville, et par l’atmosphère romantique qui s’en dégage. L’architecture est distinguée, les jardins fleuris, les églises décorées. Le Danube passe, les calèches se faufilent dans les rues, les pistes cyclables sont aménagées, les musées sont nombreux, et il y a de la musique classique tous les soirs.\n\nQuelques photos, pour donner une idée du ressenti. Bonne soirée.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260604_081341.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260604-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_084144.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260604-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_084157.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260604-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_095913.jpg",
-          "ms": 3400,
-          "label": "Cathédrale Saint-Étienne",
-          "note": "Le portail et les tours romanes",
-          "say": "media/voix/lieux/20260604_095913.mp3?v=court"
+          "src": "media/photos/IMG-20260604-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_101145.jpg",
-          "ms": 3400,
-          "label": "Place Am Hof",
-          "note": "L'église et la colonne de Marie",
-          "say": "media/voix/lieux/20260604_101145.mp3?v=court"
+          "src": "media/photos/IMG-20260604-WA0005.jpg",
+          "ms": 4600,
+          "label": "Église Maria vom Siege",
+          "note": "Mariahilf, 1868–1875"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_101349.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_101506.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_102026.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_105613.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_105906.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_110253.jpg",
-          "ms": 3400,
-          "label": "Michaelerplatz",
-          "note": "La Hofburg et sa coupole verte",
-          "say": "media/voix/lieux/20260604_110253.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_111023.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260604-WA0006.jpg",
+          "ms": 4600,
           "label": "Michaelerplatz",
           "note": "Un fiacre devant la Hofburg"
         },
         {
-          "type": "image",
-          "src": "media/photos/20260604_111029.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0008.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0009.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0010.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0011.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0012.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_111141.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260604-WA0013.jpg",
+          "ms": 4600,
+          "label": "Gustav Klimt — Le Baiser",
+          "note": "1908 · Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_111158.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260604-WA0014.jpg",
+          "ms": 4600,
+          "label": "Gustav Klimt — Jardin paysan aux tournesols",
+          "note": "1906 · Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_111447.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260604-WA0015.jpg",
+          "ms": 4600,
+          "label": "Gustav Klimt — La Mariée",
+          "note": "1917–1918, inachevée · Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_112137.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260604-WA0016.jpg",
+          "ms": 4600,
+          "label": "Gustav Klimt — L'allée du château de Kammer",
+          "note": "1912 · Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_112625.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_112635.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_112642.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_112714.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_122027.jpg",
-          "ms": 3400,
-          "label": "Église Maria vom Siege",
-          "note": "Mariahilf, 1868–1875",
-          "say": "media/voix/lieux/20260604_122027.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_122151.jpg",
-          "ms": 3400,
-          "label": "Église Maria vom Siege",
-          "note": "Friedrich von Schmidt, architecte"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_125144.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_133151.jpg",
-          "ms": 3400,
-          "label": "Belvédère supérieur",
-          "note": "La façade sur les jardins",
-          "say": "media/voix/lieux/20260604_133151.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_133318.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260604-WA0017.jpg",
+          "ms": 4600,
           "label": "Belvédère supérieur",
           "note": "Le bassin et le palais"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_133440.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260604-WA0018.jpg",
+          "ms": 4600,
           "label": "Grille du Belvédère",
           "note": "Les lions aux armes impériales"
         },
         {
-          "type": "image",
-          "src": "media/photos/20260604_134241.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0019.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0020.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0021.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0023.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0024.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_134638.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260604-WA0025.jpg",
+          "ms": 4600,
+          "label": "Josef Danhauser",
+          "note": "Scène de genre · Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_140916.jpg",
-          "ms": 3400,
-          "label": "Jardins du Belvédère",
-          "note": "Les sphinx, face à Vienne"
+          "src": "media/photos/IMG-20260604-WA0026.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_140934.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142222.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142406.jpg",
-          "ms": 3400,
-          "label": "Gustav Klimt — La maison du forestier à Weißenbach",
-          "note": "1914 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142406.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142414.jpg",
-          "ms": 1400,
-          "label": "Gustav Klimt — L'allée du château de Kammer",
-          "note": "1912 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142414.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142432.jpg",
-          "ms": 2200,
-          "label": "Gustav Klimt — Jardin paysan aux tournesols",
-          "note": "1906 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142432.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142446.jpg",
-          "ms": 2200,
-          "label": "Gustav Klimt — Le château de Kammer sur l'Attersee",
-          "note": "Vers 1910 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142446.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142509.jpg",
-          "ms": 2200,
-          "label": "Gustav Klimt — Johanna Staude",
-          "note": "1917–1918 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142509.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142615.jpg",
-          "ms": 3400,
-          "label": "Gustav Klimt — La Mariée",
-          "note": "1917–1918, inachevée · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142615.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142626.jpg",
-          "ms": 1400,
-          "label": "Gustav Klimt — Amalie Zuckerkandl",
-          "note": "1917–1918, inachevée · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142626.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142816.jpg",
-          "ms": 3400,
-          "label": "Gustav Klimt — La Mariée",
-          "note": "1917–1918, inachevée · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142816.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142909.jpg",
-          "ms": 3400,
-          "label": "Gustav Klimt — Le Baiser",
-          "note": "1908 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142909.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_142952.jpg",
-          "ms": 2200,
-          "label": "Gustav Klimt — Pavots en fleurs",
-          "note": "1907 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_142952.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143022.jpg",
-          "ms": 2200,
-          "label": "Gustav Klimt — Sonja Knips",
-          "note": "1898 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143022.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143038.jpg",
-          "ms": 2200,
-          "label": "Gustav Klimt — Les Amies",
-          "note": "Serpents d'eau I, 1904 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143038.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143045.jpg",
-          "ms": 1400,
-          "label": "Gustav Klimt — Fritza Riedler",
-          "note": "1906 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143045.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143204.jpg",
-          "ms": 3400,
-          "label": "Vincent van Gogh — La plaine d'Auvers",
-          "note": "1890 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143204.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143240.jpg",
-          "ms": 2200,
+          "src": "media/photos/IMG-20260604-WA0027.jpg",
+          "ms": 4600,
           "label": "Broncia Koller-Pinell — La Moisson",
-          "note": "Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143240.mp3?v=court"
+          "note": "Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_143247.jpg",
-          "ms": 1400,
-          "label": "Ferdinand Hodler",
-          "note": "Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143247.mp3?v=court"
+          "src": "media/photos/IMG-20260604-WA0028.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_143341.jpg",
-          "ms": 3400,
-          "label": "Claude Monet — Le Père Paul",
-          "note": "1882 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_143341.mp3?v=court"
+          "src": "media/photos/IMG-20260604-WA0029.jpg",
+          "ms": 4600,
+          "label": "Église votive",
+          "note": "La rosace et les portails"
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0032.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0033.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_143439.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143514.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143617.jpg",
-          "ms": 3400,
-          "label": "Salle de marbre du Belvédère",
-          "note": "Plafond de Carlo Innocenzo Carlone"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_143651.jpg",
-          "ms": 2200,
+          "src": "media/photos/IMG-20260604-WA0034.jpg",
+          "ms": 4600,
           "label": "Jardins du Belvédère",
           "note": "Vus depuis le palais"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_143851.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260604-WA0036.jpg",
+          "ms": 4600,
+          "label": "Ferdinand Hodler",
+          "note": "Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_144447.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260604-WA0037.jpg",
+          "ms": 4600,
           "label": "Jacques-Louis David — Bonaparte au Grand-Saint-Bernard",
-          "note": "1801 · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_144447.mp3?v=court"
+          "note": "1801 · Belvédère"
         },
         {
           "type": "image",
-          "src": "media/photos/20260604_144555.jpg",
-          "ms": 3400,
-          "label": "Josef Danhauser",
-          "note": "Scène de genre · Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_144555.mp3?v=court"
+          "src": "media/photos/IMG-20260604-WA0038.jpg",
+          "ms": 4600,
+          "label": "Gustav Klimt — Frauenbildnis",
+          "note": "1893–1894 · Belvédère"
         },
         {
-          "type": "image",
-          "src": "media/photos/20260604_145229.jpg",
-          "ms": 3400,
-          "label": "Jardins du Belvédère",
-          "note": "Depuis une fenêtre du palais"
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0039.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260604_145721.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_150627.jpg",
-          "ms": 3400,
-          "label": "Le Baiser",
-          "note": "L'affiche du Belvédère",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260604_150627.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_152732.jpg",
-          "ms": 3400,
-          "label": "Place Schwarzenberg",
-          "note": "La fontaine et le monument soviétique",
-          "say": "media/voix/lieux/20260604_152732.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_153606.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_160419.jpg",
-          "ms": 3400,
-          "label": "Opéra d'État de Vienne",
-          "note": "La loggia aux muses",
-          "say": "media/voix/lieux/20260604_160419.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_161246.jpg",
-          "ms": 3400,
-          "label": "Place Marie-Thérèse",
-          "note": "Le musée d'histoire de l'art",
-          "say": "media/voix/lieux/20260604_161246.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_162539.jpg",
-          "ms": 3400,
-          "label": "Église votive",
-          "note": "La rosace et les portails",
-          "say": "media/voix/lieux/20260604_162539.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_163744.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_163956.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_164755.jpg",
-          "ms": 3400,
-          "label": "Le Prater",
-          "note": "La Grande Roue",
-          "say": "media/voix/lieux/20260604_164755.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_165829.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260604_203147.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260604-WA0040.mp4",
+          "ms": 0
         }
       ]
     },
@@ -594,465 +219,56 @@
       "id": "20260605",
       "date": "Jour 2 · 5 juin",
       "place": "Schönbrunn",
-      "voice": "Vienne est une ville musée. J'ai flâné de palais en palais. Schönbrunn, c'est toute l'histoire de l'Autriche : la colonnade, le bassin, les statues. Le soir, j'assiste à Carmen, à l'opéra.",
-      "audio": "media/voix/20260605.mp3?v=fr",
+      "text": "Bonsoir. Vienne est une ville-musée, par son passé et par son histoire. J’ai flâné dans les rues. Je ne compte plus les palais, les hôtels particuliers, les musées, les parcs et les églises : ils font la démesure et la richesse de la ville.\n\nLe château de Schönbrunn, de style rococo, c’est toute l’histoire de l’Autriche. Ce soir, j’ai assisté à Carmen, à l’opéra.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260605_081536.jpg",
-          "ms": 3200,
-          "label": "Cathédrale Saint-Étienne",
-          "note": "La façade ouest"
+          "src": "media/photos/IMG-20260605-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260605_081612.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260605-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260605_082203.jpg",
-          "ms": 3400,
-          "label": "Cathédrale Saint-Étienne",
-          "note": "La nef"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_084010.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_084050.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_084236.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_084450.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_084728.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_085350.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_085703.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_090241.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_090400.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_090533.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_091004.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_091047.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_094356.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_101440.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102107.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102120.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102218.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102259.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102337.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102425.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_102950.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_103042.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_103128.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn — la Grande Galerie",
-          "note": "Plafond de Gregorio Guglielmi",
-          "say": "media/voix/lieux/20260605_103128.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_104341.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn",
-          "note": "Un salon des appartements"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_110203.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn",
-          "note": "La cour d'honneur"
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_110840.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_120057.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_120343.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_120824.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121230.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121257.jpg",
-          "ms": 2200,
-          "label": "Schönbrunn — fontaine de Neptune",
-          "note": "Neptune, Thétis et les tritons"
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_121333.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121523.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn — fontaine de Neptune"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121618.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121728.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121823.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_121859.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_122405.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_122422.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_122627.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_122952.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn — la Gloriette",
-          "note": "1775, au sommet du parc"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_123133.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_123407.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_124354.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_130221.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn",
-          "note": "La roseraie"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_130729.jpg",
-          "ms": 3400,
-          "label": "Schönbrunn — la Palmenhaus",
-          "note": "La grande serre"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_134331.jpg",
-          "ms": 3400,
-          "label": "Opéra d'État de Vienne",
-          "note": "Bâti de 1861 à 1869"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_140411.jpg",
-          "ms": 3400,
-          "label": "Carmen, de Bizet",
-          "note": "Opéra de Vienne, 5 juin 2026",
-          "say": "media/voix/lieux/20260605_140411.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_140705.jpg",
-          "ms": 3400,
-          "label": "Opéra d'État de Vienne"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_142626.jpg",
-          "ms": 3400,
-          "label": "Marc Chagall",
-          "note": "Albertina, collection Batliner",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260605_142626.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_142645.jpg",
-          "ms": 2200,
-          "label": "Marc Chagall",
-          "note": "Albertina, collection Batliner",
-          "fit": "contain"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_142723.jpg",
-          "ms": 2200,
-          "label": "Marc Chagall",
-          "note": "Albertina, collection Batliner",
-          "fit": "contain"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_142812.jpg",
-          "ms": 3400,
-          "label": "Marc Chagall — Maternité",
-          "note": "1914 · Albertina",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260605_142812.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_143427.jpg",
-          "ms": 3400,
-          "label": "Ferdinand Hodler",
-          "note": "Albertina",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260605_143427.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_143616.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_143951.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_144029.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_144736.jpg",
-          "ms": 3400,
-          "label": "Paul Signac — Antibes, les tours",
-          "note": "1911 · Albertina",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260605_144736.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_144801.jpg",
-          "ms": 2200,
-          "label": "Amedeo Modigliani — Nu féminin",
-          "note": "1918 · Albertina",
-          "fit": "contain",
-          "say": "media/voix/lieux/20260605_144801.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_150515.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_153304.jpg",
-          "ms": 3400,
-          "label": "Albertina",
-          "note": "La collection Batliner",
-          "say": "media/voix/lieux/20260605_153304.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_165639.jpg",
-          "ms": 3400,
-          "label": "Hofburg — la Nouvelle Aile",
-          "note": "Heldenplatz"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_170006.jpg",
-          "ms": 3400,
-          "label": "Burggarten",
-          "note": "Le jardin de la Hofburg"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_170639.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_171059.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_171122.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_171319.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_171350.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_171445.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_174256.jpg",
-          "ms": 3400,
-          "label": "Carmen, de Bizet",
-          "note": "La distribution du 5 juin 2026"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260605_180644.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260605-WA0004.jpg",
+          "ms": 4600,
           "label": "Opéra d'État de Vienne",
           "note": "La salle, avant Carmen"
         },
         {
           "type": "image",
-          "src": "media/photos/20260605_180653.jpg",
-          "ms": 1400,
-          "label": "Opéra d'État de Vienne",
-          "note": "Le rideau de Carmen"
+          "src": "media/photos/IMG-20260605-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260605_180751.jpg",
-          "ms": 3400,
-          "label": "Opéra d'État de Vienne",
-          "note": "La salle"
+          "src": "media/photos/IMG-20260605-WA0006.jpg",
+          "ms": 4600,
+          "label": "Schönbrunn",
+          "note": "La cour d'honneur"
         },
         {
-          "type": "image",
-          "src": "media/photos/20260605_215625.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260605-WA0007.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260605_215900.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260605-WA0009.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260605-WA0010.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260605-WA0011.mp4",
+          "ms": 0
         }
       ]
     },
@@ -1060,364 +276,106 @@
       "id": "20260606",
       "date": "Jour 3 · 6 juin",
       "place": "Dernier jour à Vienne",
-      "voice": "Dernier jour à pied. Encore des musées, la cathédrale Saint-Étienne, les rues pleines de monde. J'ai hâte de remonter sur le vélo. Ce soir, à l'église Saint-Charles, les Quatre Saisons de Vivaldi.",
-      "audio": "media/voix/20260606.mp3?v=fr",
+      "text": "Bonjour. Dernier jour à Vienne, et j’ai hâte de remonter sur le vélo, de retrouver les routes de montagne. Quelques photos de la journée.\n\nCe soir, concert à l’église Saint-Charles : Les Quatre Saisons de Vivaldi.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260606_084435.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260606-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_084445.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260606-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_084607.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_084909.jpg",
-          "ms": 3400,
-          "label": "Église Saint-Charles-Borromée",
-          "note": "La coupole et la colonne",
-          "say": "media/voix/lieux/20260606_084909.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_084955.jpg",
-          "ms": 3400,
-          "label": "Les Quatre Saisons, de Vivaldi",
-          "note": "Concert à Saint-Charles",
-          "say": "media/voix/lieux/20260606_084955.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_085933.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_090654.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_090707.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_090739.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_090747.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_091734.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_091740.jpg",
-          "ms": 1400,
-          "label": "Église Saint-Charles-Borromée",
-          "note": "Le maître-autel"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_093800.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_100219.jpg",
-          "ms": 3400,
-          "label": "Heldenplatz — le prince Eugène",
-          "note": "Devant la Hofburg",
-          "say": "media/voix/lieux/20260606_100219.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_100315.jpg",
-          "ms": 3400,
-          "label": "Heldenplatz — l'archiduc Charles",
-          "note": "L'Hôtel de ville au fond"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_100938.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_101133.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_104619.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_104631.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_104904.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105507.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105519.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105535.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105609.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105640.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105831.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_105936.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_111428.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_111632.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_113207.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_113316.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_113339.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_113514.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_114210.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_114555.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_115128.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_115853.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_115946.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_120143.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_120327.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_121259.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_121330.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_121350.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_121624.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_121826.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_123534.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_133522.jpg",
-          "ms": 3400,
-          "label": "Leopold Museum",
-          "note": "La plus grande collection Egon Schiele",
-          "say": "media/voix/lieux/20260606_133522.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_144605.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260606-WA0002.jpg",
+          "ms": 4600,
           "label": "Hofburg — la Nouvelle Aile",
           "note": "Heldenplatz"
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_144620.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260606-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_144750.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260606-WA0004.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0005.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0006.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_145457.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260606-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_150117.jpg",
-          "ms": 3400,
-          "label": "Volksgarten",
-          "note": "La roseraie",
-          "say": "media/voix/lieux/20260606_150117.mp3?v=court"
+          "src": "media/photos/IMG-20260606-WA0011.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_150234.jpg",
-          "ms": 3400,
-          "label": "Volksgarten",
-          "note": "La roseraie"
+          "src": "media/photos/IMG-20260606-WA0012.jpg",
+          "ms": 4600,
+          "label": "Gustav Klimt — Tod und Leben",
+          "note": "1910–1916 · Leopold Museum"
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_150244.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260606-WA0013.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_150327.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260606-WA0014.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260606_150514.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260606-WA0015.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260606_150705.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0016.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260606_151643.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0017.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260606_152459.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0018.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260606_153458.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0019.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260606_153644.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0020.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260606_161542.jpg",
-          "ms": 3400,
-          "label": "Église Saint-Pierre",
-          "note": "Peterskirche",
-          "say": "media/voix/lieux/20260606_161542.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_162000.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_162106.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_162203.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260606_162527.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260606-WA0021.mp4",
+          "ms": 0
         }
       ]
     },
@@ -1425,2262 +383,1539 @@
       "id": "20260607",
       "date": "Jour 4 · 7 juin",
       "place": "On quitte Vienne",
-      "voice": "Ce matin, je quitte Vienne. Les pistes cyclables, puis les canaux, puis la forêt et les premiers cols. Peu de voitures. Des odeurs de tilleul, de foin et de bois. Le soir, l'aubergiste m'offre son chalet pour la nuit. Neuf heures de vélo. Cent cinquante-deux kilomètres. Deux mille sept cents mètres de dénivelé.",
-      "audio": "media/voix/20260607.mp3?v=fr",
+      "text": "Bonsoir. Belle journée de vélo, pas trop chaude. J’ai quitté Vienne par les pistes cyclables, puis les canaux, avant de retrouver les routes de montagne. Plusieurs cols traversent la forêt d’épicéas, avec déjà de beaux dénivelés. Des odeurs de tilleul, de foin et de bois m’ont accompagné tout du long.\n\nTrès peu de voitures. Beaucoup de randonneurs sur les chemins, en ce dimanche. Ce soir, en buvant un coca, l’aubergiste m’a tout simplement proposé son chalet pour la nuit. Je suis heureux. Les Autrichiens sont accueillants.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260607_081136.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260607-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_093021.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260607-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_093031.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260607-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_093057.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260607-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_121450.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260607-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_135551.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260607-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_144233.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260607-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_153104.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260607-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_153303.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260607-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260607_153312.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260607-WA0009.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "image",
+          "src": "media/photos/IMG-20260607-WA0010.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "image",
+          "src": "media/photos/IMG-20260607-WA0011.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260607-WA0012.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260607-WA0013.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260607-WA0014.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260607-WA0016.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260607-WA0017.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 540,
+        "km": 152,
+        "up": 2700,
+        "speed": 16
+      }
     },
     {
       "id": "20260608",
       "date": "Jour 5 · 8 juin",
       "place": "Ça monte, ça descend",
-      "voice": "Encore une grande journée. Ici les cols ne sont pas très hauts, mais les pentes vont de huit à dix-sept pour cent. Ça me plaît. Un orage en fin de journée, puis une ferme-auberge. Onze heures. Cent soixante-seize kilomètres.",
-      "audio": "media/voix/20260608.mp3?v=fr",
+      "text": "Bonsoir. Encore une grande journée. Je n’ai pas arrêté de monter et de descendre. Ici les cols sont moins hauts que chez nous, mais ils sont tout aussi difficiles. Tous les jours, les pentes font de 8 à 17 %. Heureusement, ça me plaît. Il a fait beau, puis un petit orage en fin de soirée. Ce soir, je suis dans une ferme-auberge bien tenue.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260608_062450.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260608-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260608_062457.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260608-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260608_062543.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260608-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260608_093914.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260608-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260608_094011.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260608-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260608_094713.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260608-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260608_094733.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_094758.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_105510.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_105845.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_152822.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_155645.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_164153.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260608_191054.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260608-WA0006.jpg",
+          "ms": 4600
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 672,
+        "km": 176,
+        "up": 3638,
+        "down": 3785,
+        "speed": 15.76
+      }
     },
     {
       "id": "20260609",
       "date": "Jour 6 · 9 juin",
       "place": "Hochrindl",
-      "voice": "Je suis au Hochrindl, à mille cinq cent vingt mètres. Quatre cent vingt-trois kilomètres depuis Vienne. En montant, je demande une chambre à un homme qui passait la tondeuse. Sa femme loue un chalet. Me voilà chez eux.",
-      "audio": "media/voix/20260609.mp3?v=fr",
+      "text": "Bonsoir. Je suis au col du Hochrindl, à 1 520 mètres. J’ai donc fait 423 km depuis Vienne. Tout se passe bien. Les cols sont à 12 % de moyenne, et l’envie de grimper est toujours là. Les vallées sont bordées de pistes cyclables : c’est un vrai régal.\n\nL’activité, ici, c’est le bois : beaucoup de scieries. En haut des cols, le tourisme, ski et randonnée. Ce soir, en montant, je me suis arrêté près d’un homme qui passait la tondeuse, pour lui demander une « Zimmer », une chambre. Me voilà dans un chalet que sa femme loue. Elle n’est pas belle, la vie ?",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260609_081220.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260609-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260609_081237.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260609-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260609_100821.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260609-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260609_104919.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260609-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260609_124234.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260609-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260609_124251.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260609-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260609_124316.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260609-WA0006.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260609_131937.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260609-WA0007.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260609_132249.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260609-WA0009.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260609_143531.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260609-WA0011.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260609_143539.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260609-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260609_145810.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260609_150218.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260609_153435.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260609_202123.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260609_202215.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260609-WA0013.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 430,
+        "km": 113,
+        "up": 2280,
+        "speed": 15.8
+      }
     },
     {
       "id": "20260610",
       "date": "Jour 7 · 10 juin",
       "place": "Jour de pluie",
-      "voice": "Pluie toute la journée. Neuf degrés. Je reste au chalet. La montagne change vite. Entre deux averses, j'irai à pied jusqu'à une pizzeria tenue par deux Péruviens. Le parcours est encore long. J'en suis au début. On verra ce que dit la météo.",
-      "audio": "media/voix/20260610.mp3?v=fr",
+      "text": "Bonjour. Pluie toute la journée, et 9 degrés de ressenti. Je suis donc resté au chalet pour me reposer. Ça change vite, à la montagne. Ce soir, entre deux averses, j’irai à pied en haut du col : il y a une pizzeria tenue par deux Péruviens.\n\nPour répondre à Françoise, le parcours prévu compte 48 cols, dont 15 à plus de 2 000 mètres, 1 830 km et 35 000 mètres de dénivelé positif. Je n’en suis qu’au début. Tout dépendra de la météo.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260610_084755.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260610-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260610_084919.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260610-WA0002.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260610_170956.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260610_172011.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260610_175441.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260610-WA0003.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "rest": true
+      }
     },
     {
       "id": "20260611",
       "date": "Jour 8 · 11 juin",
       "place": "Trois degrés",
-      "voice": "La pluie s'est arrêtée. Trois degrés au matin, les sommets ont blanchi. Jambières, manchettes, trois épaisseurs sur le dos. Les rivières grondent. À vingt-trois pour cent, je mets pied à terre et je pousse. L'orage écourte l'étape. Ce soir, une ferme laitière. Ça sent le foin coupé.",
-      "audio": "media/voix/20260611.mp3?v=fr",
+      "text": "Bonjour. J’ai pu repartir ce matin : la pluie s’est arrêtée. En revanche, 3 degrés au réveil, et les sommets ont blanchi. J’ai dû mettre ma tenue d’hiver : jambières, manchettes, et trois épaisseurs sur le dos.\n\nLes rivières dévalent la pente, pleines, impressionnantes par leur grondement. La route, comme d’habitude, monte et descend : je passe d’une vallée à l’autre par un col. À un moment, la pente à 23 % m’a obligé à mettre pied à terre et à pousser le vélo.\n\nDe petits orages, l’après-midi, ont fini par écourter l’étape. Ce soir, je suis arrêté dans une ferme laitière. Ça sent bon le foin coupé. Au dîner, on va parler d’agrotourisme.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260611_060929.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260611-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_060940.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260611-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_061040.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260611-WA0003.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260611-WA0004.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260611-WA0005.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_061207.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260611-WA0006.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260611-WA0008.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_061315.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260611-WA0009.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_061532.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260611-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_064001.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260611-WA0011.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260611-WA0012.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260611_074648.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260611-WA0013.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260611_092824.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260611-WA0015.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260611_093458.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_094049.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_100306.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_111235.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_115409.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_121123.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_121152.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_121602.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_121749.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_121826.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_122045.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_151815.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_165625.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260611_190859.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260611-WA0016.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 350,
+        "km": 113,
+        "up": 1969,
+        "down": 2546,
+        "speed": 18
+      }
     },
     {
       "id": "20260612",
       "date": "Jour 9 · 12 juin",
       "place": "Au pied du Grossglockner",
-      "voice": "Pluie fine le matin. Je passe le Dientner Sattel, au sud de Salzbourg, et je m'arrête au pied du Grossglockner. Petite journée. Soixante-seize kilomètres. J'en profite pour voir le village. Demain, on verra.",
-      "audio": "media/voix/20260612.mp3?v=fr",
+      "text": "Bonjour. La pluie du matin n’arrête pas le pèlerin. J’ai quitté la ferme sous une pluie fine, toute la matinée. J’ai passé le col du Dientner Sattel, au sud de Salzbourg, et j’ai continué jusqu’à ce que la pluie s’intensifie. J’arrête l’étape au pied du Grossglockner. On verra demain.\n\nMalgré tout, les vallées sont vertes et herbeuses. Les montagnes sont belles, et les gens accueillants. Petite journée : j’en profite pour visiter le village.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260612_064417.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260612-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260612_094020.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260612-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260612_120854.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260612-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260612_123900.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260612-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260612_124001.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260612-WA0004.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260612_124655.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260612-WA0006.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260612-WA0008.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260612-WA0009.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 255,
+        "km": 76,
+        "up": 1157,
+        "down": 1307
+      }
     },
     {
       "id": "20260613",
       "date": "Jour 10 · 13 juin",
       "place": "Hochtor",
-      "voice": "Le soleil est revenu, et ça change tout. Je monte le Hochtor, deux mille cinq cents mètres, le plus haut col routier d'Autriche. Sommets enneigés, et les clochettes des génisses. Une colonie de Vespa des années soixante me double, dans une odeur d'essence. Le soir, dans le Sud-Tyrol : chapeaux de feutre, robes longues, et une fanfare de village.",
-      "audio": "media/voix/20260613.mp3?v=fr",
+      "text": "Bonsoir. Le soleil est revenu, et ça change tout. J’ai monté le col du Hochtor, à 2 500 mètres. C’est le plus haut col routier d’Autriche. Beau panorama là-haut, avec les sommets enneigés.\n\nLe bruit des clochettes des génisses en alpage m’a accompagné tout du long. Soudain, une colonie de Vespa des années 60 m’a doublé en pétaradant, dans une odeur de mélange, ces moteurs deux-temps.\n\nCe soir, je suis dans le Sud-Tyrol. Les hommes portent le chapeau de feutre, avec la petite plume sur le côté, tenue par un ruban. Les femmes portent de longues robes de couleur. J’ai même assisté à une fête de village, avec fanfare.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260613_082529.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260613-WA0000.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260613-WA0001.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_091043.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260613-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_091549.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260613-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_091558.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260613-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_091918.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_104135.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_104144.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_104146.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_110314.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_110338.jpg",
-          "ms": 2200,
+          "src": "media/photos/IMG-20260613-WA0006.jpg",
+          "ms": 4600,
           "label": "Fuscher Törl, 2 407 m",
-          "note": "Route du Grossglockner",
-          "say": "media/voix/lieux/20260613_110338.mp3?v=court"
+          "note": "Route du Grossglockner"
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_110353.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260613_110400.mp4",
-          "ms": 0
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260613_110517.mp4",
-          "ms": 0
+          "src": "media/photos/IMG-20260613-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_110735.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_110806.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260613-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "video",
-          "src": "media/videos/20260613_112731.mp4",
-          "ms": 0
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260613_112755.mp4",
+          "src": "Discussion/VID-20260613-WA0009.mp4",
           "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260613_112819.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_112936.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_113146.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_113157.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_113209.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_113640.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260613-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "video",
-          "src": "media/videos/20260613_113658.mp4",
+          "src": "Discussion/VID-20260613-WA0011.mp4",
           "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260613_113912.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_114007.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_114438.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_120747.jpg",
-          "ms": 3400,
-          "label": "Fuscher Törl, 2 439 m",
-          "note": "Le belvédère"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_121053.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_121218.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_123958.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_124032.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_124609.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_125254.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_125330.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_125345.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_125525.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_125736.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_131909.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_134018.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_134242.jpg",
-          "ms": 3400,
-          "label": "Grossglockner",
-          "note": "La conquête du sommet, 1800",
-          "say": "media/voix/lieux/20260613_134242.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_134252.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_154755.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_192516.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260613_200550.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260613-WA0012.mp4",
+          "ms": 0
         },
         {
           "type": "video",
-          "src": "media/videos/20260613_201616.mp4",
+          "src": "Discussion/VID-20260613-WA0013.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260613-WA0014.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260613-WA0015.mp4",
           "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 444,
+        "km": 111,
+        "up": 2874,
+        "down": 2561,
+        "speed": 15
+      }
     },
     {
       "id": "20260614",
       "date": "Jour 11 · 14 juin",
       "place": "San Martino",
-      "voice": "Un dimanche plus calme. Deux cols, et me voilà en Italie. Les paysans rentrent le foin sur les pentes. Les fermes sont petites, tenues, fleuries. J'étape à San Martino in Badia, au nord des Dolomites.",
-      "audio": "media/voix/20260614.mp3?v=fr",
+      "text": "Bonsoir. Ce dimanche a été plus calme. J’ai passé deux cols, et ce soir je suis en Italie. Les paysages sont toujours aussi beaux, la route est agréable, je traverse de petits villages. En campagne, je regarde les paysans rentrer le foin sur les pentes, au pied de la montagne. Ils sont vraiment méritants.\n\nLes fermes sont plutôt petites, toujours bien tenues et fleuries. Ce soir, je fais étape à San Martino in Badia, dans le Sud-Tyrol, au nord des Dolomites.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260614_065739.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260614-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_070951.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_071034.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260614-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_071621.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_071634.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260614-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_085018.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_090805.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_093138.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_093353.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260614_094435.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260614-WA0009.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_094443.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0011.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_094554.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_100301.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0013.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_100703.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0014.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_100854.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0016.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_101355.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0017.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_101509.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0018.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260614_101809.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_112754.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_113215.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_114656.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_114739.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_114811.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_115434.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_115446.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_115526.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_115743.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_121609.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_124253.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_131647.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_131653.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_141340.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_141718.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_145004.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_150319.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_150822.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_151028.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_175826.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_180420.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_180602.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260614_202019.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260614-WA0019.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 336,
+        "km": 81,
+        "up": 1866,
+        "down": 1850,
+        "speed": 14.55
+      }
     },
     {
       "id": "20260615",
       "date": "Jour 12 · 15 juin",
       "place": "Les Dolomites",
-      "voice": "Belle journée. Le passo delle Erbe, à deux mille mètres, et trois cols plus modestes. Des routes en balcon, les Dolomites en face. Ce soir, une auberge à Pens, dans le Haut-Adige, à mille cinq cents mètres.",
-      "audio": "media/voix/20260615.mp3?v=fr",
+      "text": "Bonsoir. J’ai bien roulé aujourd’hui. J’ai passé un col à 2 000 mètres, le passo delle Erbe, très joli, et trois autres plus modestes. De jolies petites routes en balcon, d’où j’aperçois les Dolomites. Ce soir, je fais étape dans une auberge à Pens, dans le Haut-Adige, à 1 500 mètres.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260615_085743.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260615-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_090659.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_091225.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_100421.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_100437.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260615-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_100620.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_100637.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260615-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_103114.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_104858.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_110035.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0009.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_110047.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260615-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260615_110207.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260615-WA0011.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_110229.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_110606.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0013.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_110636.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0018.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_131510.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0019.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_134044.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0020.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_134209.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0021.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_134736.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0022.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260615_134834.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_140748.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_140830.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_142014.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_142359.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_142437.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_142451.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_145747.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_150216.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_152500.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260615_194042.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260615-WA0023.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 457,
+        "km": 108,
+        "up": 2967,
+        "down": 2664,
+        "speed": 14
+      }
     },
     {
       "id": "20260616",
       "date": "Jour 13 · 16 juin",
       "place": "Timmelsjoch",
-      "voice": "Une grande journée, que je raconte le lendemain : je me suis endormi devant le foot. Trois cols au-dessus de deux mille mètres. Le Penser Joch, le Jaufenpass, le Timmelsjoch. La route était fermée. J'ai poussé le vélo à travers un champ pour retrouver la trace. Huit heures. Trois mille cinq cents mètres de montée.",
-      "audio": "media/voix/20260616.mp3?v=fr",
+      "text": "Le soir, j’ai regardé le foot et je me suis endormi sans écrire. La journée avait été grande : trois cols routiers à plus de 2 000 mètres. Le Penser Joch, 2 094 m. Le Jaufenpass, 2 094 m. Le Timmelsjoch, 2 509 m.\n\nJ’ai dû pousser le vélo à travers un champ pour retrouver la trace : la route était fermée pour travaux.\n\nToujours de beaux paysages, à couper le souffle. L’activité agricole bat son plein : la fenaison dans les pentes, avec du matériel adapté, quatre roues motrices, râteau de bois, motofaucheuse, et le chapeau de feutre vissé sur la tête. On est dans le Tyrol. En haut des cols, les grosses cylindrées font le spectacle : Ferrari, Porsche, Mercedes, Audi. Les motards sont très nombreux. Les vélos le sont moins, mais je rencontre tous les jours des cyclistes allemands, en vélo de route ou en vélo électrique.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260616_070007.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260617-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_070019.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260617-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_070030.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260617-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_083500.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_090600.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_090616.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260617-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_090646.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260617-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_090656.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260617-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_090714.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260617-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260616_091004.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0009.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_091014.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0010.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_091638.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0011.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_093316.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_093337.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0013.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_100350.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0014.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_100427.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0015.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_100449.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0016.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_100612.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0017.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_100620.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0018.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260616_101343.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_101428.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_141102.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_141345.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_145835.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_150605.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_152214.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_152228.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_152307.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_184708.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_190006.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_190048.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_190218.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260616_191445.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0019.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 480,
+        "km": 108,
+        "up": 3558,
+        "down": 3758,
+        "speed": 13
+      }
     },
     {
       "id": "20260617",
       "date": "Jour 14 · 17 juin",
       "place": "La voie romaine",
-      "voice": "Journée plus douce. Le col de la Pillerhöhe, puis le village de Pfunds, sur la voie romaine Claudia Augusta. C'est le chemin tranquille pour traverser les Alpes, de l'Allemagne jusqu'à Rome. Je n'ai jamais vu autant de vélos à sacoches. Leur pèlerinage à eux.",
-      "audio": "media/voix/20260617.mp3?v=fr",
+      "text": "Bonsoir. Journée plus calme. J’ai fait le col de la Pillerhöhe, à 1 559 mètres. Ce soir, je fais étape à Pfunds, un village qui se trouve sur la voie romaine Claudia Augusta. Cette voie, d’environ 700 km, est le chemin le plus facile pour traverser les Alpes à vélo, depuis le nord de l’Allemagne jusqu’à Rome.\n\nIl est vrai que je n’ai jamais rencontré autant de vélos à sacoches. C’est leur pèlerinage à eux, comme le nôtre vers Compostelle.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260617_085519.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260617-WA0020.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_113604.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0021.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_114302.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0022.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_132613.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0023.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_132634.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260617-WA0024.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_132751.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0025.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_141728.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0026.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260617_142203.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260617-WA0027.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260617_144003.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0028.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260617_161323.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0029.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260617_194710.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0030.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260617_200725.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0032.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260617_200745.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0033.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260617_201035.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0034.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260617-WA0035.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 330,
+        "km": 96,
+        "up": 1352,
+        "down": 1700,
+        "speed": 17
+      }
     },
     {
       "id": "20260618",
       "date": "Jour 15 · 18 juin",
       "place": "Zuoz",
-      "voice": "Ce matin le Tyrol, ce soir la Suisse. Du soleil, des pistes, beaucoup de cyclistes. Je croise un groupe venu de Toronto, dix jours de cols avec un guide. J'étape à Zuoz, à mille sept cents mètres. À côté, les sonnailles des génisses. Je vais bien dormir.",
-      "audio": "media/voix/20260618.mp3?v=fr",
+      "text": "Bonsoir. Ce matin, j’ai quitté le Tyrol, en Autriche, pour passer en Italie, et ce soir je suis en Suisse. J’ai passé plusieurs cols. La route était belle, avec des pistes cyclables. Beaucoup de cyclistes, et un soleil généreux, sans être trop chaud.\n\nJ’ai rencontré un groupe venu de Toronto, au Canada, pour dix jours dans les Alpes et un maximum de cols. Ils sont accompagnés d’un guide. Ce soir, je fais étape à Zuoz, un village suisse à 1 700 mètres. À côté, les sonnailles des génisses qui pâturent. Je vais bien dormir.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260618_091746.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260618-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_091829.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260618-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_091856.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260618-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_094027.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260618-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_094040.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260618-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_094206.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260618-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_094234.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260618-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_094354.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260618-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_094520.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260618-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260618_095324.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260618-WA0009.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_095353.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0010.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_095411.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0011.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_095429.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_095453.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0014.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_101524.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0015.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_103741.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0016.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_103752.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0017.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260618_103807.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_104025.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_141542.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_141556.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_141745.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_142733.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_142741.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_184006.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_184139.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_184201.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_185539.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_185601.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_190418.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_190543.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_191156.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260618_191815.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260618-WA0018.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 420,
+        "km": 114,
+        "up": 2332,
+        "down": 1609,
+        "speed": 16
+      }
     },
     {
       "id": "20260619",
       "date": "Jour 16 · 19 juin",
-      "place": "L'orage à Coire",
-      "voice": "Le matin, l'Albulapass, deux mille trois cent douze mètres. Ensuite ça descend, ça remonte. Il fait lourd. L'orage éclate. Je trouve un hôtel à Coire, à l'ouest de Davos. Quatre heures et demie. Soixante-quatorze kilomètres.",
-      "audio": "media/voix/20260619.mp3?v=fr",
+      "place": "L’orage à Coire",
+      "text": "Bonjour. Petite journée : j’ai dû m’arrêter à cause d’un orage. Ce matin, j’ai passé l’Albulapass, à 2 312 mètres. Ensuite j’ai beaucoup descendu, puis remonté pour un col à 1 500 mètres. Il a fait lourd, l’orage a éclaté, et j’ai vite trouvé un hôtel à Coire. Pour me situer : c’est à l’ouest de Davos, la célèbre station de ski.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260619_061348.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260619-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_061435.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260619-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_061515.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260619-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_061528.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260619-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_061544.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260619-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_061642.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260619-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_062102.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260619-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260619_064725.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_064957.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_100700.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103006.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103027.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103051.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103055.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103139.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103453.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260619-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "video",
-          "src": "media/videos/20260619_103734.mp4",
+          "src": "Discussion/VID-20260619-WA0008.mp4",
           "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_103847.jpg",
-          "ms": 3400
         },
         {
           "type": "video",
-          "src": "media/videos/20260619_103903.mp4",
+          "src": "Discussion/VID-20260619-WA0010.mp4",
           "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260619_104842.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260619-WA0011.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260619_104856.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260619-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260619_105013.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260619-WA0013.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260619_111343.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260619-WA0014.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260619_112639.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260619_183244.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260619-WA0015.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 270,
+        "km": 74,
+        "up": 1400,
+        "down": 2443
+      }
     },
     {
       "id": "20260620",
       "date": "Jour 17 · 20 juin",
       "place": "Saint-Gothard",
-      "voice": "Très belle journée. Deux cols au-dessus de deux mille mètres : l'Oberalp, et le Saint-Gothard. Je le monte avec un cycliste suisse. À la descente, je prends l'ancienne route, toute pavée, avec ses lacets d'autrefois. Le soir, Airolo, où l'on parle italien.",
-      "audio": "media/voix/20260620.mp3?v=fr",
+      "text": "Bonsoir. Très belle journée : beau temps, pas trop chaud, et deux cols à plus de 2 000 mètres, l’Oberalp et le Saint-Gothard. Magnifique col, que j’ai monté avec un cycliste suisse. À la descente, j’ai pris l’ancienne route, toute pavée, avec ses lacets d’autrefois. Un vrai régal.\n\nCe soir, je fais étape à Airolo, où l’on parle italien. Beaucoup de cyclistes sur ces deux cols. Et un Ironman est organisé ce week-end.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260620_074834.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260620-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_095359.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260620-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_111618.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_111633.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_140046.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_140142.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260620-WA0002.jpg",
+          "ms": 4600,
           "label": "La source du Rhin",
-          "note": "Lai da Tuma, près de Tschamut",
-          "say": "media/voix/lieux/20260620_140142.mp3?v=court"
+          "note": "Lai da Tuma, près de Tschamut"
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_140149.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260620-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_144514.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260620-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_144536.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260620-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_145019.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260620-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_145027.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260620-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_162254.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260620-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_162917.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260620-WA0009.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_162920.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260620-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_163339.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260620-WA0011.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260620_164044.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_164552.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_164750.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_164819.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_164839.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260620_164850.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_165443.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_165446.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260620_165515.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_165904.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_165929.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_165951.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_170232.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260620_170434.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_171415.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_171831.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260620_171903.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260620-WA0025.jpg",
+          "ms": 4600
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 450,
+        "km": 122,
+        "up": 2481,
+        "down": 1885,
+        "speed": 16
+      }
     },
     {
       "id": "20260621",
       "date": "Jour 18 · 21 juin",
       "place": "Nufenen, Grimsel, Susten",
-      "voice": "Dimanche vingt et un juin. Les cols sont pleins : voitures, motos, vélos, et des randonneurs sur les sentiers. Glaciers, lacs, pâturages. Je passe le Nufenen, le Grimsel et le Susten. Le soir, à Wassen, un homme du coin m'emmène à l'auberge. J'ai le gîte et le couvert. Huit heures et demie. Cent vingt-sept kilomètres.",
-      "audio": "media/voix/20260621.mp3?v=fr",
+      "text": "Bonsoir. Ce dimanche 21 juin, je n’ai pas vu la fête de la Musique en montagne, mais il y avait beaucoup de monde sur les routes des cols : grosses voitures, motards, vélos, et des randonneurs sur les sentiers. Le temps est parfait, pas d’orage, et la montagne est belle : glaciers, lacs, rivières qui coulent en abondance, pâturages, une flore impressionnante et diverse, le tout protégé par une réserve naturelle.\n\nOn est en Suisse, mais on parle français et italien couramment de ce côté des montagnes. Le dialecte allemand est bien sûr utilisé aussi. Les gens sont vraiment sympathiques.\n\nCe soir, arrivé à Wassen, je cherchais un hôtel. Un homme du coin m’a tout simplement emmené à l’auberge du village. C’est très bien : j’ai le gîte et le couvert.\n\nTrois cols au-dessus de 2 000 mètres : le Nufenen, le Grimsel et le Susten.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260621_101246.jpg",
-          "ms": 3200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_101413.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_101918.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_102108.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_102131.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_102424.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_103857.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_103912.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260621_103923.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260621-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "video",
-          "src": "media/videos/20260621_103930.mp4",
+          "src": "Discussion/VID-20260621-WA0001.mp4",
           "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_124908.jpg",
-          "ms": 3400,
-          "label": "Col du Grimsel",
-          "note": "2 164 m",
-          "say": "media/voix/lieux/20260621_124908.mp3?v=court"
+          "src": "media/photos/IMG-20260621-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_124911.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260621-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_130608.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_133006.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_152951.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_154927.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_155523.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0009.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_165722.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_173017.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0011.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_174931.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260621-WA0012.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260621_175111.jpg",
-          "ms": 3400,
-          "label": "Vers le col du Susten",
-          "note": "La ViaBerna, depuis Gadmen",
-          "say": "media/voix/lieux/20260621_175111.mp3?v=court"
+          "src": "media/photos/IMG-20260621-WA0013.jpg",
+          "ms": 4600
         },
         {
-          "type": "image",
-          "src": "media/photos/20260621_180052.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0014.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260621_181630.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0015.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0016.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0017.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0018.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0019.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0020.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0021.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0022.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0023.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260621-WA0024.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 511,
+        "km": 127,
+        "up": 3573,
+        "down": 3812,
+        "speed": 14.92
+      }
     },
     {
       "id": "20260622",
       "date": "Jour 19 · 22 juin",
       "place": "La source du Rhône",
-      "voice": "Trente-neuf degrés dans le Valais. Le matin, le col de la Furka. C'est ici que le Rhône prend sa source. Puis une longue descente jusqu'à Brigue, et la piste le long du fleuve, jusqu'à Sierre.",
-      "audio": "media/voix/20260622.mp3?v=fr",
+      "text": "Bonsoir. Journée très chaude : 39 degrés cet après-midi dans le Valais. Ce matin, j’ai passé Andermatt pour monter le Furkapass, à 2 431 mètres. C’est ici que le Rhône prend sa source. Ensuite, j’ai beaucoup descendu jusqu’à Brigue, puis j’ai suivi le Rhône à vélo jusqu’à Sierre, où je fais étape. J’en ai profité pour regarder le match Argentine–Autriche.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260622_064237.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260622-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_080711.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_083245.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_090110.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0004.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_090827.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_091508.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_091517.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_091602.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_091831.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_092947.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_094149.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_101935.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_112832.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_112839.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_112849.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_113638.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260622-WA0007.jpg",
+          "ms": 4600,
           "label": "Col de la Furka",
-          "note": "2 436 m",
-          "say": "media/voix/lieux/20260622_113638.mp3?v=court"
+          "note": "2 436 m"
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_113906.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0008.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_114049.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0009.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_114055.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260622-WA0010.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_114127.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260622-WA0011.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_115824.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0014.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_120115.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0015.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260622_120355.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_135450.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_135500.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_135539.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_135546.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_135721.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_135859.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_140049.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_140232.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_140303.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_140532.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_191612.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260622_192550.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260622-WA0016.jpg",
+          "ms": 4600
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 463,
+        "km": 133,
+        "up": 1798,
+        "down": 2123,
+        "speed": 17
+      }
     },
     {
       "id": "20260623",
       "date": "Jour 20 · 23 juin",
       "place": "Le mont Blanc",
-      "voice": "Je quitte le Valais. Le col de la Forclaz, à travers les vignes et la forêt. Je croise des marcheurs qui font le tour du Mont-Blanc. Puis le col des Montets, Chamonix, et Cluses pour finir. Demain, Genève, et le train.",
-      "audio": "media/voix/20260623.mp3?v=fr",
+      "text": "Bonjour. Tout va bien. La veille, j’ai regardé le foot et je me suis endormi. J’ai quitté le Valais pour grimper le col de la Forclaz, à travers les vignes et la forêt. J’ai rencontré des marcheurs qui font le tour du Mont-Blanc. Puis le col des Montets, Chamonix, et Cluses pour finir.\n\nCe midi, j’arrive à Genève pour prendre le train. Bonne journée.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260623_081836.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260624-WA0000.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_081908.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260624-WA0001.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_093616.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260624-WA0002.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_122524.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260624-WA0003.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_122550.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260623_122627.jpg",
-          "ms": 2200,
-          "label": "Col de la Forclaz",
-          "note": "1 527 m, tour du Mont-Blanc",
-          "say": "media/voix/lieux/20260623_122627.mp3?v=court"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260623_122707.jpg",
-          "ms": 2200
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260623_122808.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260623_125606.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260623_143611.jpg",
-          "ms": 3400,
+          "src": "media/photos/IMG-20260624-WA0004.jpg",
+          "ms": 4600,
           "label": "Col des Montets",
-          "note": "1 461 m, vers Chamonix",
-          "say": "media/voix/lieux/20260623_143611.mp3?v=court"
+          "note": "1 461 m, vers Chamonix"
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_143749.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260624-WA0005.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_143902.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260624-WA0006.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_144248.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260624-WA0007.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260623_144254.jpg",
-          "ms": 1400
+          "src": "media/photos/IMG-20260624-WA0008.jpg",
+          "ms": 4600,
+          "label": "Col de la Forclaz",
+          "note": "1 527 m, tour du Mont-Blanc"
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_144353.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0009.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_144404.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0010.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_144409.jpg",
-          "ms": 1400
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0011.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_144425.jpg",
-          "ms": 2200
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0012.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_145056.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0013.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_150555.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0015.mp4",
+          "ms": 0
         },
         {
-          "type": "image",
-          "src": "media/photos/20260623_200827.jpg",
-          "ms": 3400
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0016.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0017.mp4",
+          "ms": 0
         }
-      ]
+      ],
+      "ride": {
+        "minutes": 520,
+        "km": 139,
+        "up": 1782,
+        "down": 1796,
+        "speed": 16
+      }
     },
     {
       "id": "20260624",
       "date": "Jour 21 · 24 juin",
       "place": "Le train",
-      "voice": "Je suis bien arrivé à Genève. Me voilà dans le train pour Clermont-Ferrand. Sur le carnet, les tampons du voyage. Mille huit cent quarante-trois kilomètres à vélo. Merci à tous.",
-      "audio": "media/voix/20260624.mp3?v=fr",
+      "text": "Bonjour. Je suis bien arrivé à Genève, et me voilà dans le train pour Clermont-Ferrand.\n\nMerci à tous.",
       "media": [
         {
           "type": "image",
-          "src": "media/photos/20260624_104331.jpg",
-          "ms": 3200
+          "src": "media/photos/IMG-20260624-WA0018.jpg",
+          "ms": 4600
         },
         {
           "type": "image",
-          "src": "media/photos/20260624_104346.jpg",
-          "ms": 2200
+          "src": "media/photos/IMG-20260624-WA0019.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0020.mp4",
+          "ms": 0
+        },
+        {
+          "type": "video",
+          "src": "Discussion/VID-20260624-WA0021.mp4",
+          "ms": 0
         },
         {
           "type": "image",
-          "src": "media/photos/20260624_104533.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260624_104541.jpg",
-          "ms": 1400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260624_104652.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260624_121655.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260624_124139.jpg",
-          "ms": 3400
-        },
-        {
-          "type": "image",
-          "src": "media/photos/20260624_124257.jpg",
-          "ms": 3400
+          "src": "media/photos/IMG-20260624-WA0022.jpg",
+          "ms": 4600
         }
       ]
     }

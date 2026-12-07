@@ -10,3 +10,5 @@ _view/
 __pycache__/
 *.py
 *.pyc
+Discussion/*.txt
+Discussion/*.zip

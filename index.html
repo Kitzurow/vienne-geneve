@@ -10,565 +10,369 @@
     --paper: #f4efe6;
     --dim: rgba(244, 239, 230, .72);
     --line: rgba(244, 239, 230, .28);
+    --read: 1.18rem;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: #070707; color: var(--paper); }
   body {
+    height: 100%; overflow: hidden;
     font-family: "Palatino Linotype", Palatino, Georgia, serif;
-    overflow: hidden;
   }
-  button, input { font: inherit; color: inherit; }
-  button {
-    background: transparent;
-    border: 0;
-    cursor: pointer;
-    padding: 0;
+  #frame {
+    position: fixed; inset: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 34rem);
+    grid-template-rows: minmax(0, 1fr) auto;
   }
-  #stage { position: fixed; inset: 0; background: #070707; }
+  body:not(.text) #frame { grid-template-columns: minmax(0, 1fr); }
+  button, input { font: inherit; color: inherit; background: transparent; border: 0; }
+  button { cursor: pointer; padding: 0; }
+  #stage { position: relative; grid-column: 1; grid-row: 1; min-width: 0; min-height: 0; background: #070707; }
   .layer {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity .7s ease;
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: contain; background: #070707; opacity: 0; transition: opacity .7s ease;
   }
   .layer.on { opacity: 1; }
-  .layer.portrait, .layer.full {
-    object-fit: contain;
-    background: #070707;
-    animation: none;
-    transform: none;
-  }
   #vignette {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    box-shadow: inset 0 0 160px 40px rgba(0, 0, 0, .45);
-    z-index: 2;
-  }
-  #chapter {
-    position: absolute;
-    inset: 0;
-    z-index: 3;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2rem;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity .8s ease;
-  }
-  #chapter.show { opacity: 1; }
-  #chapter .card {
-    padding: 1.1rem 1.5rem 1.25rem;
-    background: rgba(0, 0, 0, .48);
-  }
-  #chapter .date {
-    font-family: "Segoe UI", sans-serif;
-    font-size: .78rem;
-    letter-spacing: .42em;
-    text-transform: uppercase;
-    text-indent: .42em;
-    color: var(--paper);
-  }
-  #chapter .place {
-    margin: .45rem 0 0;
-    font-size: clamp(2.4rem, 6vw, 5.2rem);
-    font-weight: normal;
-    letter-spacing: -.02em;
-    line-height: .95;
+    position: absolute; inset: 0; pointer-events: none; z-index: 2;
+    box-shadow: inset 0 0 140px 30px rgba(0, 0, 0, .4);
   }
   #art-badge {
-    position: absolute;
-    left: 1.15rem;
-    bottom: 5.5rem;
-    z-index: 4;
-    max-width: min(26rem, calc(100% - 2.4rem));
-    padding: .55rem .85rem .62rem;
-    background: rgba(0, 0, 0, .55);
-    backdrop-filter: blur(10px);
-    opacity: 0;
-    transform: translateY(8px);
-    transition: opacity .5s ease, transform .5s ease;
-    pointer-events: none;
+    position: absolute; top: 1.1rem; left: 1.1rem; z-index: 4;
+    max-width: min(28rem, 70vw); padding: .7rem .85rem .75rem;
+    background: rgba(7, 7, 7, .72); border: 1px solid var(--line);
+    opacity: 0; transform: translateY(-6px); transition: opacity .35s ease, transform .35s ease;
   }
   #art-badge.show { opacity: 1; transform: none; }
-  #art-badge strong {
-    display: block;
-    font-weight: normal;
-    font-size: clamp(.98rem, 1.7vw, 1.18rem);
-    line-height: 1.25;
-    letter-spacing: .01em;
-  }
+  #art-badge strong { display: block; font-weight: normal; font-size: 1.15rem; }
   #art-badge span {
-    display: block;
-    margin-top: .22rem;
-    font-family: "Segoe UI", sans-serif;
-    font-size: .68rem;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: var(--dim);
+    display: block; margin-top: .2rem;
+    font-family: "Segoe UI", sans-serif; font-size: .75rem; letter-spacing: .04em; color: var(--dim);
   }
-  #art-badge span:empty { display: none; }
-  #caption {
-    position: absolute;
-    left: 50%;
-    bottom: 5.2rem;
-    transform: translateX(-50%);
-    z-index: 4;
-    width: min(38rem, calc(100% - 3rem));
+  #journal {
+    grid-column: 2; grid-row: 1; min-width: 0; min-height: 0; overflow: auto;
+    padding: 1.15rem 1.25rem 1.4rem;
+    background: #070707; border-left: 1px solid var(--line);
+  }
+  body:not(.text) #journal { display: none; }
+  #journal-date {
     margin: 0;
-    padding: .85rem 1.1rem;
-    background: rgba(0, 0, 0, .5);
-    font-size: 1.02rem;
-    line-height: 1.45;
-    text-align: center;
-    display: none;
+    font-family: "Segoe UI", sans-serif; font-size: .72rem;
+    letter-spacing: .16em; text-transform: uppercase; color: var(--dim);
   }
-  body.text #caption { display: block; }
+  #journal-place { margin: .25rem 0 .8rem; font-weight: normal; font-size: 1.7rem; }
+  #stats {
+    margin: 0 0 .55rem;
+    font-family: "Segoe UI", sans-serif;
+    font-size: .84rem; letter-spacing: .03em;
+  }
+  #stats:empty { display: none; }
+  #writing {
+    margin: 0; max-width: 46rem;
+    font-size: var(--read); line-height: 1.48; white-space: pre-wrap;
+  }
   #end {
-    position: absolute;
-    inset: 0;
-    z-index: 5;
-    display: none;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background: rgba(0, 0, 0, .55);
-    text-align: center;
+    position: fixed; inset: 0; z-index: 6; display: none; overflow: auto;
+    background: #070707; padding: 2.6rem 1.1rem 6.2rem;
   }
-  #end.show { display: flex; }
-  #end h2 {
-    margin: 0;
-    font-size: clamp(2.8rem, 7vw, 6rem);
-    font-weight: normal;
-  }
-  #end p {
-    margin: .8rem 0 0;
+  #end.show { display: block; }
+  #end .sheet { width: min(52rem, 100%); margin: 0 auto; }
+  #end .kicker, #end h3, #end .fine, #end figcaption, #end .figure span, #end td, #end th {
     font-family: "Segoe UI", sans-serif;
-    letter-spacing: .28em;
-    text-transform: uppercase;
-    font-size: .78rem;
-    color: var(--dim);
   }
+  #end .kicker {
+    margin: 0; letter-spacing: .2em; text-transform: uppercase; font-size: .72rem; color: var(--dim);
+  }
+  #end h2 { margin: .3rem 0 0; font-weight: normal; font-size: clamp(2.2rem, 5vw, 3.8rem); }
+  #end .lead { margin: .8rem 0 1.2rem; color: var(--dim); max-width: 40rem; }
+  #end .figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: .65rem; }
+  #end .figure { border: 1px solid var(--line); padding: .8rem .7rem .9rem; min-height: 5.8rem; }
+  #end .figure b { display: block; font-weight: normal; font-size: clamp(1.35rem, 2.6vw, 2rem); }
+  #end .figure span {
+    display: block; margin-top: .3rem; font-size: .66rem; letter-spacing: .07em;
+    text-transform: uppercase; color: var(--dim); line-height: 1.35;
+  }
+  #end section { margin-top: 1.6rem; }
+  #end h3 {
+    margin: 0 0 .7rem; font-size: .72rem; font-weight: normal;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--dim);
+  }
+  #end .row { display: grid; grid-template-columns: 4.4rem 1fr auto; gap: .65rem; align-items: center; margin: 0 0 .42rem; }
+  #end .track { height: .5rem; background: rgba(244, 239, 230, .12); }
+  #end .track i { display: block; height: 100%; background: var(--paper); }
+  #end .track i.down { background: rgba(244, 239, 230, .45); }
+  #end .val { font-variant-numeric: tabular-nums; min-width: 5.2rem; text-align: right; font-size: .92rem; }
+  #end .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  #chart-table { overflow-x: auto; }
+  #end table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: .88rem; }
+  #end { overflow-x: hidden; }
+  #end th, #end td { text-align: right; padding: .38rem .35rem; border-bottom: 1px solid rgba(244, 239, 230, .12); }
+  #end th:first-child, #end td:first-child { text-align: left; }
+  #end th { color: var(--dim); font-weight: normal; letter-spacing: .06em; font-size: .68rem; text-transform: uppercase; }
+  #end .fine { margin: 1rem 0 0; color: var(--dim); font-size: .78rem; line-height: 1.45; }
+  #end svg { width: 100%; height: auto; display: block; }
   #cover {
-    position: absolute;
-    inset: 0;
-    z-index: 6;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2rem;
-    background: rgba(0, 0, 0, .46);
+    position: fixed; inset: 0; z-index: 7;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 2rem; background: rgba(0, 0, 0, .5);
   }
   #cover.gone { display: none; }
   #cover .kicker {
-    font-family: "Segoe UI", sans-serif;
-    letter-spacing: .46em;
-    text-transform: uppercase;
-    font-size: .78rem;
-    text-indent: .46em;
+    font-family: "Segoe UI", sans-serif; letter-spacing: .32em; text-transform: uppercase; font-size: .75rem;
   }
-  #cover h1 {
-    margin: .7rem 0 0;
-    font-size: clamp(3rem, 8vw, 7rem);
-    font-weight: normal;
-    letter-spacing: -.03em;
-    line-height: .92;
-  }
-  #cover .note {
-    max-width: 28rem;
-    margin: 1.4rem 0 0;
-    font-family: "Segoe UI", sans-serif;
-    font-size: .92rem;
-    line-height: 1.45;
-    color: var(--dim);
-  }
+  #cover h1 { margin: .4rem 0 0; font-weight: normal; font-size: clamp(3rem, 8vw, 6rem); line-height: .92; }
+  #cover .note { max-width: 28rem; color: var(--dim); }
   #start {
-    margin-top: 2rem;
-    padding: .85rem 1.6rem;
-    border: 1px solid var(--paper);
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    font-family: "Segoe UI", sans-serif;
-    font-size: .78rem;
+    margin-top: 1.6rem; padding: .8rem 1.4rem; border: 1px solid var(--paper);
+    letter-spacing: .16em; text-transform: uppercase;
+    font-family: "Segoe UI", sans-serif; font-size: .76rem;
   }
-  #start:hover { background: var(--paper); color: #111; }
   #bar {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 7;
-    display: flex;
-    align-items: center;
-    gap: .8rem;
-    padding: .85rem 1.1rem 1rem;
-    background: linear-gradient(transparent, rgba(0,0,0,.72));
-    font-family: "Segoe UI", sans-serif;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity .35s ease;
+    position: relative; grid-column: 1 / -1; grid-row: 2; z-index: 8;
+    display: flex; align-items: center; gap: .7rem;
+    padding: .7rem 1rem .85rem;
+    background: #070707; border-top: 1px solid var(--line);
+    font-family: "Segoe UI", sans-serif; opacity: 0; pointer-events: none;
   }
   body.started #bar { pointer-events: auto; }
   body.ui #bar, body.paused #bar { opacity: 1; }
-  #cover ~ #bar { display: none; }
   #play {
-    width: 2.4rem;
-    height: 2.4rem;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    font-size: .85rem;
-    flex: none;
+    width: 2.3rem; height: 2.3rem; border: 1px solid var(--line); border-radius: 50%; flex: none;
   }
-  #where {
-    flex: none;
-    min-width: 11rem;
-    font-size: .82rem;
-    letter-spacing: .04em;
-    white-space: nowrap;
-  }
-  #where small { display: block; color: var(--dim); letter-spacing: .16em; text-transform: uppercase; font-size: .68rem; }
-  #scrub { flex: 1; accent-color: var(--paper); min-width: 4rem; }
-  #count, .toggle, #tempo {
-    flex: none;
-    font-size: .75rem;
-    letter-spacing: .08em;
-    color: var(--dim);
-  }
+  #where { flex: none; min-width: 9rem; font-size: .8rem; }
+  #where small { display: block; color: var(--dim); letter-spacing: .12em; text-transform: uppercase; font-size: .64rem; }
+  #scrub { flex: 1; accent-color: var(--paper); min-width: 3rem; }
+  #count, .toggle, #tempo { flex: none; font-size: .74rem; letter-spacing: .06em; color: var(--dim); }
   .toggle.on, #tempo { color: var(--paper); }
   #days {
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 8;
-    width: min(22rem, 100%);
-    margin: 0;
-    padding: 1.2rem 1rem 5rem;
-    list-style: none;
-    background: rgba(8, 8, 8, .92);
-    overflow: auto;
-    transform: translateX(100%);
-    transition: transform .35s ease;
+    position: fixed; top: 0; right: 0; bottom: 0; z-index: 9;
+    width: min(22rem, 100%); margin: 0; padding: 1rem 1rem 5rem; list-style: none;
+    background: rgba(8, 8, 8, .94); overflow: auto; transform: translateX(100%); transition: transform .3s ease;
   }
   #days.open { transform: none; }
   #days button {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    width: 100%;
-    text-align: left;
-    padding: .55rem .4rem;
-    border-bottom: 1px solid rgba(244, 239, 230, .12);
-    font-family: Georgia, serif;
-    font-size: 1.05rem;
+    display: flex; justify-content: space-between; gap: 1rem; width: 100%;
+    text-align: left; padding: .5rem .3rem; border-bottom: 1px solid rgba(244, 239, 230, .12);
+    font-family: Georgia, serif; font-size: 1.02rem;
   }
   #days button.now { color: #fff; }
-  #days .d {
-    font-family: "Segoe UI", sans-serif;
-    font-size: .72rem;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-    color: var(--dim);
-    padding-top: .25rem;
-  }
+  #days .d { font-family: "Segoe UI", sans-serif; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
   #jump {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    z-index: 9;
-    font-family: "Segoe UI", sans-serif;
-    font-size: .75rem;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    border: 1px solid var(--line);
-    padding: .45rem .7rem;
-    background: rgba(0, 0, 0, .35);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity .35s ease;
+    position: absolute; top: 1rem; right: 1rem; z-index: 8;
+    font-family: "Segoe UI", sans-serif; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase;
+    border: 1px solid var(--line); padding: .4rem .65rem; background: rgba(0, 0, 0, .35);
+    opacity: 0; pointer-events: none;
   }
   body.started #jump { pointer-events: auto; }
-  body.ui #jump, body.paused #jump, #days.open ~ #jump { opacity: 1; }
+  body.ui #jump, body.paused #jump, body:has(#days.open) #jump { opacity: 1; }
+  @media (max-width: 860px) {
+    body.text #frame {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: minmax(0, 1fr) minmax(7.5rem, 32vh) auto;
+    }
+    body.text #journal {
+      grid-column: 1; grid-row: 2;
+      border-left: 0; border-top: 1px solid var(--line);
+      padding: .8rem 1rem 1rem;
+    }
+    body.text #bar { grid-row: 3; }
+    #journal-place { font-size: 1.35rem; }
+  }
+  @media (max-width: 720px) {
+    #end .figures, #end .pair { grid-template-columns: 1fr 1fr; }
+    #where { display: none; }
+  }
 </style>
 </head>
-<body>
+<body class="text">
+<div id="frame">
 <div id="stage">
   <img id="picA" class="layer" alt="">
   <img id="picB" class="layer" alt="">
   <video id="clip" class="layer" playsinline></video>
   <div id="vignette"></div>
-  <div id="chapter"><div class="card"><div class="date"></div><h2 class="place"></h2></div></div>
   <div id="art-badge"><strong></strong><span></span></div>
-  <p id="caption"></p>
-  <div id="end"><h2>Merci à tous</h2><p>Vienne — Genève</p></div>
-  <div id="cover">
-    <div class="kicker">Juin 2026</div>
-    <h1>De Vienne<br>à Genève</h1>
-    <p class="note">Les photos défilent. Une voix raconte la journée, puis se tait. Le texte peut rester caché.</p>
-    <button id="start" type="button" disabled>Chargement…</button>
-  </div>
+  <button id="jump" type="button">Jours</button>
 </div>
-<button id="jump" type="button">Jours</button>
-<ul id="days"></ul>
+<aside id="journal">
+  <p id="journal-date"></p>
+  <h2 id="journal-place"></h2>
+  <p id="stats"></p>
+  <p id="writing"></p>
+</aside>
 <div id="bar">
   <button id="play" type="button" aria-label="Lecture">▶</button>
   <div id="where"><small id="when"></small><span id="place"></span></div>
   <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Position">
   <span id="count"></span>
   <button id="tempo" type="button">1×</button>
-  <button id="voiceBtn" class="toggle on" type="button">Voix</button>
-  <button id="textBtn" class="toggle" type="button">Texte</button>
+  <button id="smaller" class="toggle" type="button" aria-label="Texte plus petit">A−</button>
+  <button id="larger" class="toggle" type="button" aria-label="Texte plus grand">A+</button>
+  <button id="textBtn" class="toggle on" type="button">Texte</button>
 </div>
+</div>
+<div id="end"></div>
+<div id="cover">
+  <div class="kicker">Juin 2026</div>
+  <h1>De Vienne<br>à Genève</h1>
+  <p class="note">Les photos défilent. Le carnet reste écrit, et les chiffres du trajet ferment la route.</p>
+  <button id="start" type="button" disabled>Chargement…</button>
+</div>
+<ul id="days"></ul>
 <script>
 const picA = document.getElementById("picA");
 const picB = document.getElementById("picB");
 const clip = document.getElementById("clip");
-const chapterEl = document.getElementById("chapter");
-const caption = document.getElementById("caption");
-const artBadge = document.getElementById("art-badge");
-const artTitle = artBadge.querySelector("strong");
-const artNote = artBadge.querySelector("span");
-const cover = document.getElementById("cover");
+const badge = document.getElementById("art-badge");
+const badgeTitle = badge.querySelector("strong");
+const badgeNote = badge.querySelector("span");
+const statsEl = document.getElementById("stats");
+const writingEl = document.getElementById("writing");
 const endEl = document.getElementById("end");
+const cover = document.getElementById("cover");
 const playBtn = document.getElementById("play");
 const whenEl = document.getElementById("when");
 const placeEl = document.getElementById("place");
 const scrub = document.getElementById("scrub");
 const countEl = document.getElementById("count");
 const tempoBtn = document.getElementById("tempo");
-const voiceBtn = document.getElementById("voiceBtn");
 const textBtn = document.getElementById("textBtn");
 const daysEl = document.getElementById("days");
 const jumpBtn = document.getElementById("jump");
 
-const speeds = [1, 1.5, 2];
-let speedIndex = 0;
 let story = null;
 let flat = [];
 let index = 0;
 let playing = false;
-let voiceOn = true;
 let front = 0;
 let timer = 0;
-let chapterToken = 0;
-let showToken = 0;
-let hideUi = 0;
-const voice = new Audio();
-const aside = new Audio();
+const speeds = [1, 1.5, 2];
+let speedIndex = 0;
+let readSize = Number(localStorage.getItem("v2-read")) || 1.18;
+document.documentElement.style.setProperty("--read", readSize + "rem");
+
 const music = new Audio();
+music.preload = "auto";
+music.volume = 0;
 const beds = {
   city: ["media/musique/golden-1.mp3", "media/musique/golden-2.mp3", "media/musique/golden-3.mp3", "media/musique/golden-4.mp3"],
   road: ["media/musique/hills-1.mp3", "media/musique/hills-2.mp3", "media/musique/hills-3.mp3", "media/musique/hills-4.mp3", "media/musique/hills-5.mp3", "media/musique/hills-6.mp3"],
 };
 let musicGroup = "";
-const musicCursor = { city: 0, road: 0 };
-music.preload = "auto";
-music.volume = 0;
+const musicAt = { city: 0, road: 0 };
 const pics = [picA, picB];
-const cache = new Map();
 
-function speed() { return speeds[speedIndex]; }
-
-function musicBed(dayIndex) {
-  return story.days[dayIndex].id <= "20260606" ? "city" : "road";
+function fr(value, digits) {
+  return new Intl.NumberFormat("fr-FR", {
+    maximumFractionDigits: digits,
+    minimumFractionDigits: digits,
+  }).format(value);
 }
-
-function someoneTalks() {
-  const voiceTalks = voiceOn && !!voice.src && !voice.paused && !voice.ended;
-  const asideTalks = voiceOn && !!aside.src && !aside.paused && !aside.ended;
-  const clipTalks = clip.classList.contains("on") && !clip.paused && !clip.ended;
-  return voiceTalks || asideTalks || clipTalks;
+function hourText(minutes) {
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  return m ? h + " h " + String(m).padStart(2, "0") : h + " h";
+}
+function speedText(value) {
+  const text = String(value);
+  const digits = text.includes(".") ? text.split(".")[1].length : 0;
+  return fr(value, digits);
+}
+function rideLine(ride) {
+  if (!ride || ride.rest) return ride && ride.rest ? "Journée d’arrêt, au chalet." : "";
+  const bits = [];
+  if (ride.minutes) bits.push(hourText(ride.minutes));
+  if (ride.km) bits.push(fr(ride.km, 0) + " km");
+  if (ride.up) bits.push(fr(ride.up, 0) + " m +");
+  if (ride.down) bits.push(fr(ride.down, 0) + " m −");
+  if (ride.speed) bits.push(speedText(ride.speed) + " km/h");
+  return bits.join("  ·  ");
 }
 
 function setMusic(dayIndex) {
-  const group = musicBed(dayIndex);
+  const id = story.days[dayIndex].id;
+  const group = id <= "20260606" ? "city" : "road";
+  const talking = clip.classList.contains("on") && !clip.paused && !clip.ended;
+  const target = playing ? (talking ? 0.1 : 0.34) : 0;
+  music.volume += (target - music.volume) * 0.35;
   if (group === musicGroup && music.src) {
     if (playing && music.paused) music.play().catch(() => {});
     return;
   }
   musicGroup = group;
   const list = beds[group];
-  const at = musicCursor[group] % list.length;
-  musicCursor[group] = at + 1;
-  music.volume = Math.min(music.volume, 0.04);
+  const at = musicAt[group] % list.length;
+  musicAt[group] = at + 1;
   music.src = list[at];
   if (playing) music.play().catch(() => {});
 }
-
 music.addEventListener("ended", () => {
   if (!musicGroup || !playing) return;
   const list = beds[musicGroup];
-  const at = musicCursor[musicGroup] % list.length;
-  musicCursor[musicGroup] = at + 1;
+  const at = musicAt[musicGroup] % list.length;
+  musicAt[musicGroup] = at + 1;
   music.src = list[at];
   music.play().catch(() => {});
 });
-
 setInterval(() => {
-  const open = playing && cover.classList.contains("gone") && !endEl.classList.contains("show");
-  const goal = open ? (someoneTalks() ? 0.12 : 0.34) : 0;
-  const step = music.volume < goal ? 0.018 : 0.028;
-  music.volume = Math.abs(music.volume - goal) <= step ? goal : music.volume + Math.sign(goal - music.volume) * step;
-  if (goal === 0 && music.volume === 0 && !music.paused) music.pause();
-  if (goal > 0 && playing && music.paused && music.src) music.play().catch(() => {});
-}, 140);
-
-function warm(i) {
-  const item = flat[i];
-  if (!item || item.type !== "image" || cache.has(item.src)) return;
-  const image = new Image();
-  image.src = item.src;
-  cache.set(item.src, image);
-}
-
-function showChapter(day) {
-  chapterEl.querySelector(".date").textContent = day.date;
-  chapterEl.querySelector(".place").textContent = day.place;
-  chapterEl.classList.add("show");
-  const token = ++chapterToken;
-  setTimeout(() => {
-    if (token === chapterToken) chapterEl.classList.remove("show");
-  }, 4200);
-}
-
-function startVoice(day) {
-  voice.pause();
-  if (!voiceOn) return;
-  voice.src = day.audio;
-  voice.playbackRate = speed();
-  voice.play().catch(() => {});
-  voice.onloadedmetadata = () => stretch(flat[index] ? flat[index].day : 0);
-}
-
-function stretch(dayIndex) {
-  const images = flat.filter((item) => item.day === dayIndex && item.type === "image");
-  if (!images.length || !Number.isFinite(voice.duration)) return;
-  const sum = images.reduce((total, item) => total + item.ms, 0);
-  const need = voice.duration * 1000 + 700;
-  if (need <= sum) return;
-  const extra = (need - sum) / images.length;
-  images.forEach((item) => { item.hold = item.ms + extra; });
-}
-
-function journalAlive() {
-  if (!voiceOn || !voice.src) return false;
-  if (!Number.isFinite(voice.duration) || voice.duration === 0) return true;
-  return !voice.ended && voice.currentTime < voice.duration - 0.35;
-}
-
-function schedule() {
-  clearTimeout(timer);
-  if (!playing) return;
-  const item = flat[index];
-  if (!item || item.type === "video") return;
-  let ms = (item.hold || item.ms) / speed();
-  const next = flat[index + 1];
-  const last = !next || next.day !== item.day;
-  if (last && voiceOn && voice.duration && !voice.paused && !voice.ended) {
-    const remain = (voice.duration - voice.currentTime) * 1000 / speed();
-    if (remain > ms) ms = remain + 350;
-  }
-  if (voiceOn && aside.src && !aside.paused && !aside.ended && Number.isFinite(aside.duration)) {
-    const remain = (aside.duration - aside.currentTime) * 1000 / speed();
-    if (remain + 450 > ms) ms = remain + 450;
-  }
-  timer = setTimeout(() => go(index + 1), ms);
-}
-
-function speakLabel(item) {
-  aside.onloadedmetadata = null;
-  if (!voiceOn || journalAlive()) {
-    aside.pause();
+  if (!story || !playing || endEl.classList.contains("show")) {
+    if (music.volume > 0.01) music.volume *= 0.82;
+    else music.pause();
     return;
   }
-  if (!item || !item.say) {
-    aside.pause();
-    return;
-  }
-  const previous = flat[index - 1];
-  if (previous && previous.label === item.label && (previous.note || "") === (item.note || "")) return;
-  if (aside.src.endsWith(item.say) && !aside.paused && !aside.ended) return;
-  aside.pause();
-  aside.src = item.say;
-  aside.playbackRate = speed();
-  aside.onloadedmetadata = () => {
-    if (playing && flat[index] === item) schedule();
-  };
-  aside.play().catch(() => {});
-}
+  setMusic(flat[index] ? flat[index].day : 0);
+}, 240);
 
 function showBadge(item) {
   if (!item || !item.label) {
-    artBadge.classList.remove("show");
+    badge.classList.remove("show");
     return;
   }
-  artTitle.textContent = item.label;
-  artNote.textContent = item.note || "";
-  artBadge.classList.add("show");
+  badgeTitle.textContent = item.label;
+  badgeNote.textContent = item.note || "";
+  badge.classList.add("show");
 }
 
 function showImage(item) {
-  const token = ++showToken;
-  artBadge.classList.remove("show");
   clip.pause();
   clip.classList.remove("on");
-  const back = 1 - front;
-  const incoming = pics[back];
+  const incoming = pics[1 - front];
   const outgoing = pics[front];
-  const reveal = () => {
-    if (token !== showToken) return;
-    incoming.className = "layer on full";
-    incoming.alt = item.label || "";
+  incoming.onload = () => {
+    incoming.classList.add("on");
     outgoing.classList.remove("on");
-    front = back;
-    showBadge(item);
-    speakLabel(item);
-    schedule();
+    front = 1 - front;
   };
-  if (incoming.getAttribute("src") === item.src && incoming.complete && incoming.naturalWidth) {
-    reveal();
-    return;
-  }
-  incoming.onload = reveal;
+  incoming.alt = item.label || "";
   incoming.src = item.src;
 }
 
 function showVideo(item) {
   showBadge(null);
-  aside.pause();
   pics[front].classList.remove("on");
-  if (voiceOn) voice.pause();
-  clip.className = "layer on full";
-  clip.playbackRate = speed();
+  clip.classList.add("on");
+  clip.playbackRate = speeds[speedIndex];
   clip.src = item.src;
   clip.play().catch(() => go(index + 1));
 }
+clip.addEventListener("ended", () => { if (playing) go(index + 1); });
 
-clip.addEventListener("loadedmetadata", () => {
-  clip.classList.toggle("portrait", clip.videoHeight > clip.videoWidth);
-});
+function showEnd() {
+  playing = false;
+  clearTimeout(timer);
+  clip.pause();
+  showBadge(null);
+  endEl.classList.add("show");
+  endEl.scrollTop = 0;
+  playBtn.textContent = "▶";
+  document.body.classList.add("paused", "ui");
+}
 
 function go(nextIndex) {
   if (!story) return;
   clearTimeout(timer);
   if (nextIndex >= flat.length) {
-    playing = false;
-    clearTimeout(timer);
-    showBadge(null);
-    voice.pause();
-    aside.pause();
-    clip.pause();
-    endEl.classList.add("show");
-    playBtn.textContent = "▶";
-    document.body.classList.add("paused");
+    showEnd();
     return;
   }
   if (nextIndex < 0) nextIndex = 0;
@@ -579,156 +383,308 @@ function go(nextIndex) {
   const day = story.days[item.day];
   whenEl.textContent = day.date;
   placeEl.textContent = day.place;
-  caption.textContent = day.voice;
+  document.getElementById("journal-date").textContent = day.date;
+  document.getElementById("journal-place").textContent = day.place;
+  writingEl.textContent = day.text;
+  statsEl.textContent = rideLine(day.ride);
+  if (entered) document.getElementById("journal").scrollTop = 0;
   countEl.textContent = (index + 1) + " / " + flat.length;
   scrub.value = String(index);
   [...daysEl.children].forEach((li, dayIndex) => {
-    li.firstChild.classList.toggle("now", dayIndex === item.day);
+    if (li.firstChild) li.firstChild.classList.toggle("now", dayIndex === item.day);
   });
-  warm(index + 1);
-  warm(index + 2);
-  warm(index + 3);
-  if (entered) {
-    showChapter(day);
-    flat.forEach((media) => {
-      if (media.day === item.day) delete media.hold;
-    });
-    startVoice(day);
+  showBadge(item.type === "image" ? item : null);
+  if (item.type === "video") showVideo(item);
+  else {
+    showImage(item);
+    const ms = (item.ms || 4600) / speeds[speedIndex];
+    timer = setTimeout(() => { if (playing) go(index + 1); }, ms);
   }
   setMusic(item.day);
-  if (item.type === "video") showVideo(item);
-  else showImage(item);
 }
 
 function setPlaying(value) {
   playing = value;
   playBtn.textContent = playing ? "❚❚" : "▶";
   document.body.classList.toggle("paused", !playing);
-  voice.playbackRate = speed();
-  aside.playbackRate = speed();
-  clip.playbackRate = speed();
+  clip.playbackRate = speeds[speedIndex];
   if (!playing) {
     clearTimeout(timer);
-    voice.pause();
-    aside.pause();
     clip.pause();
+    return;
+  }
+  if (endEl.classList.contains("show")) {
+    go(0);
     return;
   }
   const item = flat[index];
   if (!item) return;
   if (item.type === "video") clip.play().catch(() => {});
   else {
-    if (voiceOn && journalAlive()) voice.play().catch(() => {});
-    else if (voiceOn && aside.src && aside.currentTime < (aside.duration || 0) - 0.15) aside.play().catch(() => {});
-    schedule();
+    const ms = (item.ms || 4600) / speeds[speedIndex];
+    timer = setTimeout(() => go(index + 1), ms);
   }
 }
 
-clip.addEventListener("ended", () => {
-  if (voiceOn && voice.currentTime > 0 && voice.currentTime < (voice.duration || 0) - 0.2) {
-    voice.play().catch(() => {});
-  }
-  if (playing) go(index + 1);
-});
+function bars(host, rows, klass) {
+  host.replaceChildren();
+  const max = Math.max(...rows.map((row) => row.value), 1);
+  rows.forEach((row) => {
+    const line = document.createElement("div");
+    line.className = "row";
+    const name = document.createElement("div");
+    name.textContent = row.date;
+    const track = document.createElement("div");
+    track.className = "track";
+    const fill = document.createElement("i");
+    if (klass) fill.className = klass;
+    fill.style.width = Math.max(1.5, (row.value / max) * 100) + "%";
+    track.appendChild(fill);
+    const val = document.createElement("div");
+    val.className = "val";
+    val.textContent = row.label;
+    line.append(name, track, val);
+    host.appendChild(line);
+  });
+}
+
+function cumulative(days) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 640 190");
+  let total = 0;
+  const points = days.map((day) => {
+    if (day.ride && day.ride.km) total += day.ride.km;
+    return total;
+  });
+  const max = Math.max(...points, 1);
+  const step = points.length > 1 ? 600 / (points.length - 1) : 600;
+  const coords = points.map((value, i) => [20 + i * step, 168 - (value / max) * 150]);
+  const poly = document.createElementNS(svg.namespaceURI, "polyline");
+  poly.setAttribute("fill", "none");
+  poly.setAttribute("stroke", "#f4efe6");
+  poly.setAttribute("stroke-width", "2");
+  poly.setAttribute("points", coords.map((pair) => pair.join(",")).join(" "));
+  svg.appendChild(poly);
+  coords.forEach((pair, i) => {
+    const dot = document.createElementNS(svg.namespaceURI, "circle");
+    dot.setAttribute("cx", pair[0]);
+    dot.setAttribute("cy", pair[1]);
+    dot.setAttribute("r", "3");
+    dot.setAttribute("fill", "#f4efe6");
+    svg.appendChild(dot);
+    if (i % 2 === 0) {
+      const label = document.createElementNS(svg.namespaceURI, "text");
+      label.setAttribute("x", pair[0]);
+      label.setAttribute("y", 184);
+      label.setAttribute("fill", "rgba(244,239,230,.7)");
+      label.setAttribute("font-size", "11");
+      label.setAttribute("font-family", "Segoe UI, sans-serif");
+      label.setAttribute("text-anchor", "middle");
+      label.textContent = days[i].date.split("·").pop().trim().replace(" juin", "");
+      svg.appendChild(label);
+    }
+  });
+  return svg;
+}
+
+function renderEnd() {
+  const riding = story.days.filter((day) => day.ride);
+  const moved = riding.filter((day) => day.ride.km);
+  const km = moved.reduce((sum, day) => sum + day.ride.km, 0);
+  const minutes = moved.reduce((sum, day) => sum + (day.ride.minutes || 0), 0);
+  const up = moved.reduce((sum, day) => sum + (day.ride.up || 0), 0);
+  const downDays = moved.filter((day) => day.ride.down);
+  const down = downDays.reduce((sum, day) => sum + day.ride.down, 0);
+  const timed = moved.filter((day) => day.ride.minutes);
+  const timedKm = timed.reduce((sum, day) => sum + day.ride.km, 0);
+  const timedMin = timed.reduce((sum, day) => sum + day.ride.minutes, 0);
+  const mean = timedMin ? timedKm / (timedMin / 60) : 0;
+  endEl.replaceChildren();
+  const sheet = document.createElement("div");
+  sheet.className = "sheet";
+  sheet.innerHTML = `
+    <p class="kicker">Le trajet</p>
+    <h2>De Vienne à Genève</h2>
+    <p class="lead">Les chiffres sont ceux du carnet, jour après jour. Le 10 juin est un jour d’arrêt.</p>
+    <div class="figures" id="sum"></div>
+    <section><h3>Kilomètres</h3><div id="chart-km"></div></section>
+    <section><h3>Kilomètres cumulés</h3><div id="chart-sum"></div></section>
+    <section><h3>Vitesse notée</h3><div id="chart-speed"></div></section>
+    <section>
+      <h3>Dénivelé</h3>
+      <div class="pair">
+        <div><h3>Montée</h3><div id="chart-up"></div></div>
+        <div><h3>Descente</h3><div id="chart-down"></div></div>
+      </div>
+    </section>
+    <section><h3>Le détail</h3><div id="chart-table"></div></section>
+    <p class="fine" id="chart-fine"></p>`;
+  endEl.appendChild(sheet);
+  const cards = [
+    [fr(km, 0), "kilomètres à vélo"],
+    [hourText(minutes), "passées en selle"],
+    [fr(mean, 1).replace(".", ","), "km/h, distance ÷ temps"],
+    [fr(up, 0), "mètres de montée"],
+  ];
+  const figures = document.getElementById("sum");
+  cards.forEach(([strong, span]) => {
+    const card = document.createElement("div");
+    card.className = "figure";
+    const title = document.createElement("b");
+    title.textContent = strong;
+    const note = document.createElement("span");
+    note.textContent = span;
+    card.append(title, note);
+    figures.appendChild(card);
+  });
+  const short = (day) => day.date.split("·").pop().trim().replace(" juin", "");
+  bars(document.getElementById("chart-km"), riding.map((day) => ({
+    date: short(day),
+    value: day.ride.km || 0,
+    label: day.ride.rest ? "repos" : fr(day.ride.km, 0) + " km",
+  })));
+  document.getElementById("chart-sum").appendChild(cumulative(riding));
+  bars(document.getElementById("chart-speed"), moved.filter((day) => day.ride.speed).map((day) => ({
+    date: short(day),
+    value: day.ride.speed,
+    label: speedText(day.ride.speed) + " km/h",
+  })));
+  const climbed = moved.filter((day) => day.ride.up);
+  bars(document.getElementById("chart-up"), climbed.map((day) => ({
+    date: short(day), value: day.ride.up, label: fr(day.ride.up, 0) + " m",
+  })));
+  bars(document.getElementById("chart-down"), downDays.map((day) => ({
+    date: short(day), value: day.ride.down, label: fr(day.ride.down, 0) + " m",
+  })), "down");
+  const table = document.createElement("table");
+  const head = document.createElement("tr");
+  ["Jour", "Temps", "Km", "Km/h", "Montée", "Descente"].forEach((label) => {
+    const cell = document.createElement("th");
+    cell.textContent = label;
+    head.appendChild(cell);
+  });
+  table.appendChild(head);
+  riding.forEach((day) => {
+    const ride = day.ride;
+    const row = document.createElement("tr");
+    const cells = ride.rest
+      ? [short(day) + " juin", "repos", "—", "—", "—", "—"]
+      : [
+          short(day) + " juin",
+          ride.minutes ? hourText(ride.minutes) : "—",
+          ride.km ? fr(ride.km, 0) : "—",
+          ride.speed ? speedText(ride.speed) : "—",
+          ride.up ? fr(ride.up, 0) : "—",
+          ride.down ? fr(ride.down, 0) : "—",
+        ];
+    cells.forEach((value) => {
+      const cell = document.createElement("td");
+      cell.textContent = value;
+      row.appendChild(cell);
+    });
+    table.appendChild(row);
+  });
+  document.getElementById("chart-table").appendChild(table);
+  document.getElementById("chart-fine").textContent =
+    "Descente notée : " + fr(down, 0) + " m, sur les jours où elle est écrite. " +
+    "Elle manque le 7 et le 9 juin. La vitesse du 12 et du 19 juin n’est pas dans le carnet : " +
+    "elle n’apparaît pas dans le graphique, mais ces journées comptent dans la moyenne distance ÷ temps. " +
+    "Le 9 juin, le compteur affichait 423 km depuis Vienne.";
+}
 
 playBtn.addEventListener("click", () => setPlaying(!playing));
 tempoBtn.addEventListener("click", () => {
   speedIndex = (speedIndex + 1) % speeds.length;
   tempoBtn.textContent = String(speeds[speedIndex]).replace(".", ",") + "×";
-  voice.playbackRate = speed();
-  aside.playbackRate = speed();
-  clip.playbackRate = speed();
-  if (playing) schedule();
-});
-voice.addEventListener("ended", () => {
-  const item = flat[index];
-  if (!playing || !item || item.type !== "image" || journalAlive()) return;
-  speakLabel(item);
-  schedule();
-});
-voiceBtn.addEventListener("click", () => {
-  voiceOn = !voiceOn;
-  voiceBtn.classList.toggle("on", voiceOn);
-  if (!voiceOn) {
-    voice.pause();
-    aside.pause();
-  } else if (playing && flat[index] && flat[index].type !== "video") {
-    startVoice(story.days[flat[index].day]);
+  clip.playbackRate = speeds[speedIndex];
+  if (playing && flat[index] && flat[index].type === "image") {
+    clearTimeout(timer);
+    timer = setTimeout(() => go(index + 1), (flat[index].ms || 4600) / speeds[speedIndex]);
   }
 });
 textBtn.addEventListener("click", () => {
   document.body.classList.toggle("text");
   textBtn.classList.toggle("on", document.body.classList.contains("text"));
 });
-function arm() {
+function changeRead(delta) {
+  readSize = Math.min(1.7, Math.max(0.9, Math.round((readSize + delta) * 100) / 100));
+  document.documentElement.style.setProperty("--read", readSize + "rem");
+  localStorage.setItem("v2-read", String(readSize));
+}
+document.getElementById("smaller").addEventListener("click", () => changeRead(-0.1));
+document.getElementById("larger").addEventListener("click", () => changeRead(0.1));
+scrub.addEventListener("change", () => {
+  document.body.classList.add("started", "ui");
   playing = true;
   playBtn.textContent = "❚❚";
   document.body.classList.remove("paused");
-  document.body.classList.add("started");
-}
-scrub.addEventListener("change", () => {
-  arm();
   go(Number(scrub.value));
 });
 jumpBtn.addEventListener("click", () => daysEl.classList.toggle("open"));
 
 document.addEventListener("keydown", (event) => {
-  if (cover && !cover.classList.contains("gone") && event.key !== "Enter") return;
+  if (!cover.classList.contains("gone") && event.key !== "Enter") return;
   if (event.key === " ") {
     event.preventDefault();
     setPlaying(!playing);
-  } else if (event.key === "ArrowRight") {
-    arm();
-    go(index + 1);
-  } else if (event.key === "ArrowLeft") {
-    arm();
-    go(index - 1);
-  } else if (event.key === "ArrowDown") {
-    const day = flat[index] ? flat[index].day : 0;
-    const jump = flat.findIndex((item) => item.day === day + 1);
-    if (jump >= 0) { arm(); go(jump); }
-  } else if (event.key === "ArrowUp") {
-    const day = flat[index] ? flat[index].day : 0;
-    const jump = flat.findIndex((item) => item.day === Math.max(0, day - 1));
-    if (jump >= 0) { arm(); go(jump); }
-  }
+  } else if (event.key === "ArrowRight") go(index + 1);
+  else if (event.key === "ArrowLeft") go(index - 1);
 });
-
-function pokeUi() {
-  document.body.classList.add("ui");
-  clearTimeout(hideUi);
-  hideUi = setTimeout(() => document.body.classList.remove("ui"), 2200);
-}
-document.addEventListener("mousemove", pokeUi);
-document.addEventListener("touchstart", pokeUi, { passive: true });
-
 document.getElementById("stage").addEventListener("click", (event) => {
-  if (event.target.closest("#cover, #bar, #days, #jump")) return;
+  if (event.target.closest("#cover, #bar, #days, #jump, #end, #journal")) return;
   if (!cover.classList.contains("gone")) return;
   setPlaying(!playing);
 });
+let hideUi = 0;
+function poke() {
+  document.body.classList.add("ui");
+  clearTimeout(hideUi);
+  hideUi = setTimeout(() => document.body.classList.remove("ui"), 2400);
+}
+document.addEventListener("mousemove", poke);
+document.addEventListener("touchstart", poke, { passive: true });
 
 fetch("story.json", { cache: "no-store" })
   .then((response) => response.json())
   .then((data) => {
     story = data;
+    renderEnd();
     data.days.forEach((day, dayIndex) => {
       day.media.forEach((item) => flat.push({ ...item, day: dayIndex }));
       const li = document.createElement("li");
       const button = document.createElement("button");
       button.type = "button";
-      button.innerHTML = "<span></span><span class='d'></span>";
-      button.querySelector("span").textContent = day.place;
-      button.querySelector(".d").textContent = day.date;
+      const title = document.createElement("span");
+      title.textContent = day.place;
+      const when = document.createElement("span");
+      when.className = "d";
+      when.textContent = day.date;
+      button.append(title, when);
       button.addEventListener("click", () => {
         const jump = flat.findIndex((item) => item.day === dayIndex);
         daysEl.classList.remove("open");
-        arm();
-        go(jump);
+        document.body.classList.add("started", "ui");
+        playing = true;
+        playBtn.textContent = "❚❚";
+        document.body.classList.remove("paused");
+        cover.classList.add("gone");
+        go(jump < 0 ? 0 : jump);
       });
       li.appendChild(button);
       daysEl.appendChild(li);
     });
+    const bilan = document.createElement("li");
+    const bilanBtn = document.createElement("button");
+    bilanBtn.type = "button";
+    bilanBtn.textContent = "Le trajet";
+    bilanBtn.addEventListener("click", () => {
+      daysEl.classList.remove("open");
+      cover.classList.add("gone");
+      document.body.classList.add("started");
+      showEnd();
+    });
+    bilan.appendChild(bilanBtn);
+    daysEl.appendChild(bilan);
     scrub.max = String(Math.max(0, flat.length - 1));
     const first = flat.find((item) => item.type === "image");
     if (first) {
@@ -743,7 +699,7 @@ fetch("story.json", { cache: "no-store" })
 document.getElementById("start").addEventListener("click", () => {
   if (!story) return;
   cover.classList.add("gone");
-  document.body.classList.add("started", "ui");
+  document.body.classList.add("started", "ui", "text");
   playing = true;
   playBtn.textContent = "❚❚";
   go(0);
