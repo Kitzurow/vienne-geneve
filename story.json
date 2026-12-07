@@ -387,36 +387,6 @@
       "media": [
         {
           "type": "image",
-          "src": "media/photos/IMG-20260607-WA0000.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260607-WA0001.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260607-WA0002.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260607-WA0003.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260607-WA0004.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260607-WA0005.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
           "src": "media/photos/IMG-20260607-WA0006.jpg",
           "ms": 4600
         },
