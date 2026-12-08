@@ -21,10 +21,9 @@
   #frame {
     position: fixed; inset: 0;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(18rem, 34rem);
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: minmax(0, 1fr) auto;
   }
-  body:not(.text) #frame { grid-template-columns: minmax(0, 1fr); }
   button, input { font: inherit; color: inherit; background: transparent; border: 0; }
   button { cursor: pointer; padding: 0; }
   #stage { position: relative; grid-column: 1; grid-row: 1; min-width: 0; min-height: 0; background: #070707; }
@@ -50,11 +49,14 @@
     font-family: "Segoe UI", sans-serif; font-size: .75rem; letter-spacing: .04em; color: var(--dim);
   }
   #journal {
-    grid-column: 2; grid-row: 1; min-width: 0; min-height: 0; overflow: auto;
-    padding: 1.15rem 1.25rem 1.4rem;
-    background: #070707; border-left: 1px solid var(--line);
+    display: none;
+    grid-column: 1; grid-row: 1; z-index: 5;
+    min-width: 0; min-height: 0; overflow: auto;
+    padding: 2.5rem 1.4rem 2rem;
+    background: #070707;
   }
-  body:not(.text) #journal { display: none; }
+  body.page #journal { display: block; }
+  #journal .sheet { width: min(40rem, 100%); margin: 0 auto; }
   #journal-date {
     margin: 0;
     font-family: "Segoe UI", sans-serif; font-size: .72rem;
@@ -77,8 +79,14 @@
   }
   #stats:empty { display: none; }
   #writing {
-    margin: 0; max-width: 46rem;
+    margin: 0;
     font-size: var(--read); line-height: 1.48; white-space: pre-wrap;
+  }
+  #to-photos {
+    margin-top: 1.5rem; border: 1px solid var(--paper); color: var(--paper);
+    padding: .55rem .9rem;
+    font-family: "Segoe UI", sans-serif; font-size: .72rem;
+    letter-spacing: .14em; text-transform: uppercase;
   }
   #end {
     position: fixed; inset: 0; z-index: 6; display: none; overflow: auto;
@@ -137,20 +145,18 @@
     font-family: "Segoe UI", sans-serif; font-size: .76rem;
   }
   #bar {
-    position: relative; grid-column: 1 / -1; grid-row: 2; z-index: 8;
+    position: relative; grid-column: 1; grid-row: 2; z-index: 8;
     display: grid; grid-template-columns: minmax(0, 1fr) auto;
     align-items: center; column-gap: 0;
     background: #070707; border-top: 1px solid var(--line);
     font-family: "Segoe UI", sans-serif; opacity: 0; pointer-events: none;
   }
-  body.text #bar { grid-template-columns: minmax(0, 1fr) minmax(18rem, 34rem); }
   body.started #bar { opacity: 1; pointer-events: auto; }
   #bar-main, #bar-tools {
     display: flex; align-items: center; gap: .7rem; min-width: 0;
     padding: .6rem 1rem .75rem;
   }
   #bar-tools { justify-content: flex-end; }
-  body.text #bar-tools { border-left: 1px solid var(--line); justify-content: space-between; }
   #play {
     width: 2.3rem; height: 2.3rem; border: 1px solid var(--line); border-radius: 50%; flex: none;
   }
@@ -184,33 +190,22 @@
   #days button.now { color: #fff; }
   #days .d { font-family: "Segoe UI", sans-serif; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
   #jump {
-    position: absolute; top: 1rem; right: 1rem; z-index: 8;
+    position: fixed; top: 1rem; right: 1rem; z-index: 8;
     font-family: "Segoe UI", sans-serif; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase;
     border: 1px solid var(--line); padding: .4rem .65rem; background: rgba(0, 0, 0, .35);
     opacity: 0; pointer-events: none;
   }
   body.started #jump { pointer-events: auto; }
   body.ui #jump, body.paused #jump, body:has(#days.open) #jump { opacity: 1; }
-  @media (max-width: 860px) {
-    body.text #frame {
-      grid-template-columns: minmax(0, 1fr);
-      grid-template-rows: minmax(0, 1fr) minmax(7.5rem, 32vh) auto;
-    }
-    body.text #journal {
-      grid-column: 1; grid-row: 2;
-      border-left: 0; border-top: 1px solid var(--line);
-      padding: .8rem 1rem 1rem;
-    }
-    body.text #bar { grid-row: 3; grid-template-columns: minmax(0, 1fr); }
-    body.text #bar-tools { border-left: 0; justify-content: flex-start; padding-top: 0; }
-    #journal-place { font-size: 1.35rem; }
-  }
   @media (max-width: 720px) {
     #end .figures, #end .pair { grid-template-columns: 1fr 1fr; }
+    #bar { grid-template-columns: minmax(0, 1fr); }
+    #bar-tools { justify-content: flex-start; padding-top: 0; }
+    #journal-place { font-size: 1.35rem; }
   }
 </style>
 </head>
-<body class="text">
+<body>
 <div id="frame">
 <div id="stage">
   <img id="picA" class="layer" alt="">
@@ -221,11 +216,14 @@
   <button id="jump" type="button">Jours</button>
 </div>
 <aside id="journal">
-  <p id="journal-date"></p>
-  <h2 id="journal-place"></h2>
-  <div id="route"></div>
-  <p id="stats"></p>
-  <p id="writing"></p>
+  <div class="sheet">
+    <p id="journal-date"></p>
+    <h2 id="journal-place"></h2>
+    <div id="route"></div>
+    <p id="stats"></p>
+    <p id="writing"></p>
+    <button id="to-photos" type="button">Les photos</button>
+  </div>
 </aside>
 <div id="bar">
   <div id="bar-main">
@@ -239,7 +237,7 @@
     <button id="tempo" type="button">1×</button>
     <button id="smaller" class="toggle" type="button" aria-label="Texte plus petit">A−</button>
     <button id="larger" class="toggle" type="button" aria-label="Texte plus grand">A+</button>
-    <button id="textBtn" class="toggle on" type="button">Texte</button>
+    <button id="textBtn" class="toggle" type="button">Texte</button>
     <button id="full" type="button">Plein écran</button>
   </div>
 </div>
@@ -248,7 +246,7 @@
 <div id="cover">
   <div class="kicker">Juin 2026</div>
   <h1>De Vienne<br>à Genève</h1>
-  <p class="note">Les photos défilent. Le carnet reste écrit, et les chiffres du trajet ferment la route.</p>
+  <p class="note">Le texte du jour d’abord, puis les photos en plein écran. Les chiffres du trajet ferment la route.</p>
   <button id="start" type="button" disabled>Chargement…</button>
 </div>
 <ul id="days"></ul>
@@ -292,6 +290,7 @@ const ROUTE = [
 
 let story = null;
 let flat = [];
+let mediaTotal = 0;
 let index = 0;
 let playing = false;
 let front = 0;
@@ -403,12 +402,16 @@ function renderRoute(host, currentId) {
     host.appendChild(button);
   });
 }
+function textMs(day) {
+  const letters = (day.text || "").length;
+  return Math.min(52000, Math.max(12000, 8000 + letters * 32));
+}
 function goToDay(id) {
   if (!story) return;
   const dayIndex = story.days.findIndex((day) => day.id === id);
   if (dayIndex < 0) return;
   const jump = flat.findIndex((item) => item.day === dayIndex);
-  document.body.classList.add("started", "ui", "text");
+  document.body.classList.add("started", "ui");
   playing = true;
   playBtn.textContent = "❚❚";
   document.body.classList.remove("paused");
@@ -438,8 +441,21 @@ function arm(item) {
   const ms = (item.ms || 4600) / speeds[speedIndex];
   timer = setTimeout(() => { if (playing && !reading && shown === index) go(index + 1); }, ms);
 }
+function showPage(item) {
+  frame += 1;
+  clip.pause();
+  clip.classList.remove("on");
+  document.body.classList.add("page");
+  textBtn.classList.add("on");
+  showBadge(null);
+  shown = index;
+  preload(index + 1);
+  if (playing && !reading) arm(item);
+}
 function showImage(item) {
   const token = ++frame;
+  document.body.classList.remove("page");
+  textBtn.classList.remove("on");
   clip.pause();
   clip.classList.remove("on");
   const current = pics[front];
@@ -472,6 +488,8 @@ function showImage(item) {
 
 function showVideo(item) {
   const token = ++frame;
+  document.body.classList.remove("page");
+  textBtn.classList.remove("on");
   showBadge(null);
   pics.forEach((pic) => pic.classList.remove("on"));
   clip.classList.add("on");
@@ -529,13 +547,14 @@ function go(nextIndex) {
   writingEl.textContent = day.text;
   statsEl.textContent = rideLine(day.ride);
   if (entered) document.getElementById("journal").scrollTop = 0;
-  countEl.textContent = (index + 1) + " / " + flat.length;
+  countEl.textContent = item.type === "text" ? "Texte" : item.no + " / " + mediaTotal;
   scrub.value = String(index);
   [...daysEl.children].forEach((li, dayIndex) => {
     if (li.firstChild) li.firstChild.classList.toggle("now", dayIndex === item.day);
   });
   showBadge(item.type === "image" ? item : null);
-  if (item.type === "video") showVideo(item);
+  if (item.type === "text") showPage(item);
+  else if (item.type === "video") showVideo(item);
   else showImage(item);
   setMusic(item.day);
 }
@@ -734,11 +753,21 @@ tempoBtn.addEventListener("click", () => {
   speedIndex = (speedIndex + 1) % speeds.length;
   tempoBtn.textContent = String(speeds[speedIndex]).replace(".", ",") + "×";
   clip.playbackRate = speeds[speedIndex];
-  if (playing && shown === index && flat[index] && flat[index].type === "image") arm(flat[index]);
+  if (playing && shown === index && flat[index] && flat[index].type !== "video") arm(flat[index]);
 });
 textBtn.addEventListener("click", () => {
-  document.body.classList.toggle("text");
-  textBtn.classList.toggle("on", document.body.classList.contains("text"));
+  const item = flat[index];
+  if (!item) return;
+  document.body.classList.add("started", "ui");
+  playing = true;
+  playBtn.textContent = "❚❚";
+  document.body.classList.remove("paused");
+  if (item.type === "text") {
+    go(index + 1);
+    return;
+  }
+  const textAt = flat.findIndex((entry) => entry.day === item.day && entry.type === "text");
+  if (textAt >= 0) go(textAt);
 });
 function changeRead(delta) {
   readSize = Math.min(1.7, Math.max(0.9, Math.round((readSize + delta) * 100) / 100));
@@ -784,7 +813,11 @@ fetch("story.json", { cache: "no-store" })
     story = data;
     renderEnd();
     data.days.forEach((day, dayIndex) => {
-      day.media.forEach((item) => flat.push({ ...item, day: dayIndex }));
+      flat.push({ type: "text", day: dayIndex, ms: textMs(day) });
+      day.media.forEach((item) => {
+        mediaTotal += 1;
+        flat.push({ ...item, day: dayIndex, no: mediaTotal });
+      });
       const li = document.createElement("li");
       const button = document.createElement("button");
       button.type = "button";
@@ -831,21 +864,16 @@ fetch("story.json", { cache: "no-store" })
     start.textContent = "Commencer";
   });
 
-let resumeRead = 0;
-function pointerOnJournal(event) {
-  setReading(Boolean(event.target && event.target.closest && event.target.closest("#journal")));
+function keepReading() {
+  const item = flat[index];
+  if (!document.body.classList.contains("page") || !item || item.type !== "text" || !playing) return;
+  arm(item);
 }
-document.addEventListener("pointermove", pointerOnJournal);
-journal.addEventListener("pointerenter", () => setReading(true));
-journal.addEventListener("pointerleave", (event) => {
-  if (event.relatedTarget && journal.contains(event.relatedTarget)) return;
-  setReading(false);
+journal.addEventListener("pointermove", keepReading);
+journal.addEventListener("scroll", keepReading, { passive: true });
+document.getElementById("to-photos").addEventListener("click", () => {
+  if (flat[index] && flat[index].type === "text") go(index + 1);
 });
-journal.addEventListener("scroll", () => {
-  setReading(true);
-  clearTimeout(resumeRead);
-  resumeRead = setTimeout(() => { if (!journal.matches(":hover")) setReading(false); }, 1600);
-}, { passive: true });
 fullBtn.addEventListener("click", () => {
   if (document.fullscreenElement) document.exitFullscreen();
   else document.documentElement.requestFullscreen().catch(() => {});
@@ -856,7 +884,7 @@ document.addEventListener("fullscreenchange", () => {
 document.getElementById("start").addEventListener("click", () => {
   if (!story) return;
   cover.classList.add("gone");
-  document.body.classList.add("started", "ui", "text");
+  document.body.classList.add("started", "ui");
   playing = true;
   playBtn.textContent = "❚❚";
   go(0);
