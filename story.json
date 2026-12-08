@@ -16,12 +16,16 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260604-WA0002.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Michaelerplatz",
+          "note": "La Hofburg et sa coupole verte"
         },
         {
           "type": "image",
           "src": "media/photos/IMG-20260604-WA0003.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Herrengasse",
+          "note": "Le Café Central et le palais Pallavicini"
         },
         {
           "type": "image",
@@ -87,7 +91,9 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260604-WA0026.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Opéra d'État de Vienne",
+          "note": "La façade sur le Ring"
         },
         {
           "type": "image",
@@ -99,7 +105,9 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260604-WA0028.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Salle de marbre du Belvédère",
+          "note": "Plafond de Carlo Innocenzo Carlone"
         },
         {
           "type": "image",
@@ -126,12 +134,16 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260605-WA0002.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Heldenplatz — le prince Eugène",
+          "note": "Devant la Hofburg"
         },
         {
           "type": "image",
           "src": "media/photos/IMG-20260605-WA0003.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Musée d'histoire de l'art",
+          "note": "La coupole, place Marie-Thérèse"
         },
         {
           "type": "image",
@@ -143,7 +155,9 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260605-WA0005.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Schönbrunn — la Gloriette",
+          "note": "1775, au sommet du parc"
         },
         {
           "type": "image",
@@ -168,12 +182,16 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0000.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Heldenplatz",
+          "note": "La Hofburg"
         },
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0001.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Heldenplatz",
+          "note": "La Hofburg"
         },
         {
           "type": "image",
@@ -185,17 +203,23 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0003.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Weltmuseum Wien",
+          "note": "Dans la Nouvelle Aile de la Hofburg"
         },
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0004.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Volksgarten",
+          "note": "La roseraie"
         },
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0011.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Colonne de la peste",
+          "note": "Le Graben"
         },
         {
           "type": "image",
@@ -212,12 +236,16 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0014.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Burgtheater",
+          "note": "La façade sur le Ring"
         },
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0015.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Hôtel de ville de Vienne",
+          "note": "Le Rathaus"
         }
       ]
     },
@@ -488,7 +516,9 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260613-WA0000.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Fuscher Törl, 2 407 m",
+          "note": "Le parking, route du Grossglockner"
         },
         {
           "type": "video",

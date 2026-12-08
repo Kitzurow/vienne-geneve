@@ -859,7 +859,7 @@ function poke() {
 document.addEventListener("mousemove", poke);
 document.addEventListener("touchstart", poke, { passive: true });
 
-fetch("story.json?v=2", { cache: "no-store" })
+fetch("story.json?v=4", { cache: "no-store" })
   .then((response) => response.json())
   .then((data) => {
     story = data;
