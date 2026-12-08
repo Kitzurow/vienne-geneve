@@ -64,14 +64,18 @@
     display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
   #journal-date {
-    margin: 0;
+    margin: .15rem 0 0; text-align: center;
     font-family: "Segoe UI", sans-serif; font-size: 1.05rem;
     letter-spacing: .14em; text-transform: uppercase; color: var(--dim);
   }
-  #journal-place { margin: .2rem 0 .55rem; font-weight: normal; font-size: clamp(2.1rem, 4.2vw, 3rem); }
+  #journal-place {
+    margin: .2rem 0 .85rem; text-align: center; font-weight: normal;
+    font-size: clamp(2.1rem, 4.2vw, 3rem);
+  }
   #route, #end .route {
     display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .7rem; margin: 0 0 1rem;
   }
+  #route { justify-content: center; margin-bottom: 1.15rem; }
   #route button, #end .route button {
     font-family: "Segoe UI", sans-serif; font-size: 1.15rem; letter-spacing: .01em;
     color: rgba(244, 239, 230, .38); padding: .05rem .05rem;
@@ -79,8 +83,9 @@
   #route button.past, #end .route button.past { color: rgba(244, 239, 230, .78); }
   #route button.now, #end .route button.now { color: var(--paper); font-size: 1.65rem; }
   #stats {
-    display: flex; flex-wrap: wrap; gap: .35rem 1.5rem;
-    margin: .15rem 0 .85rem;
+    display: flex; flex-wrap: wrap; justify-content: center; text-align: center;
+    gap: .35rem 1.5rem;
+    margin: .75rem 0 0; flex: none;
     font-family: "Segoe UI", sans-serif;
   }
   #stats:empty { display: none; }
@@ -96,10 +101,10 @@
   #stats .rest { margin: 0; font-size: 1.45rem; }
   #writing {
     margin: 0; flex: 1 1 auto; min-height: 0; overflow: auto;
-    font-size: var(--read); line-height: 1.42; white-space: pre-wrap;
+    font-size: var(--read); line-height: 1.48; white-space: pre-wrap; text-align: left;
   }
   #to-photos {
-    margin-top: .75rem; align-self: flex-start;
+    margin-top: auto; align-self: center; flex: none;
     border: 1px solid var(--line); color: var(--dim);
     padding: .4rem .7rem;
     font-family: "Segoe UI", sans-serif; font-size: .68rem;
@@ -218,6 +223,7 @@
     #end .figures, #end .pair { grid-template-columns: 1fr 1fr; }
     #bar { grid-template-columns: minmax(0, 1fr); }
     #bar-tools { justify-content: flex-start; padding-top: 0; }
+    body.page #journal { padding-top: 2.8rem; }
     #journal-place { font-size: 1.85rem; }
     #route button, #end .route button { font-size: 1rem; }
     #route button.now, #end .route button.now { font-size: 1.35rem; }
@@ -236,12 +242,12 @@
 </div>
 <aside id="journal">
   <div class="sheet">
+    <div id="route"></div>
     <p id="journal-date"></p>
     <h2 id="journal-place"></h2>
-    <div id="route"></div>
-    <p id="stats"></p>
     <p id="writing"></p>
     <button id="to-photos" type="button">Les photos</button>
+    <p id="stats"></p>
   </div>
 </aside>
 <div id="bar">
@@ -320,7 +326,8 @@ let timer = 0;
 const ahead = new Image();
 const speeds = [1, 1.5, 2];
 let speedIndex = 0;
-let readSize = Number(localStorage.getItem("v2-read")) || 1.18;
+let readSize = Number(localStorage.getItem("v2-read")) || 1.9;
+if (readSize < 1.7) readSize = 1.9;
 document.documentElement.style.setProperty("--read", readSize + "rem");
 
 const music = new Audio();
@@ -441,21 +448,49 @@ function textMs(day) {
   const letters = (day.text || "").length;
   return Math.min(42000, Math.max(9000, 7000 + letters * 40));
 }
+let pageHoldMs = 0;
+let scrollJob = 0;
+function stopAutoScroll() {
+  scrollJob += 1;
+}
+function startAutoScroll(durationMs) {
+  const job = ++scrollJob;
+  const overflow = writingEl.scrollHeight - writingEl.clientHeight;
+  if (overflow <= 8) return;
+  const from = writingEl.scrollTop;
+  const distance = Math.max(0, overflow - from);
+  const delay = 1400;
+  const travel = Math.max(1600, durationMs - delay - 1400);
+  const t0 = performance.now();
+  const step = (now) => {
+    if (job !== scrollJob || !document.body.classList.contains("page")) return;
+    if (!playing || reading) return;
+    const elapsed = now - t0;
+    if (elapsed < delay && from === 0) {
+      requestAnimationFrame(step);
+      return;
+    }
+    const t = Math.min(1, Math.max(0, elapsed - (from === 0 ? delay : 0)) / travel);
+    writingEl.scrollTop = from + distance * t;
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+function preparePage() {
+  writingEl.style.fontSize = readSize + "rem";
+  writingEl.style.lineHeight = "1.48";
+  writingEl.scrollTop = 0;
+  const letters = writingEl.textContent.length;
+  const base = Math.min(48000, Math.max(10000, 8000 + letters * 42));
+  const overflow = writingEl.scrollHeight - writingEl.clientHeight;
+  pageHoldMs = overflow > 8 ? Math.max(base, Math.min(75000, 2800 + overflow * 34)) : base;
+}
 function fitWriting() {
   if (!document.body.classList.contains("page")) return;
-  let size = Math.min(Math.max(readSize, 1.08), 1.48);
-  let leading = 1.42;
-  const apply = () => {
-    writingEl.style.fontSize = size + "rem";
-    writingEl.style.lineHeight = String(leading);
-  };
-  apply();
-  let guard = 0;
-  while (writingEl.scrollHeight > writingEl.clientHeight + 2 && size > 0.64 && guard < 30) {
-    size = Math.round((size - 0.035) * 100) / 100;
-    leading = Math.max(1.24, Math.round((leading - 0.012) * 1000) / 1000);
-    apply();
-    guard += 1;
+  preparePage();
+  if (playing && !reading && flat[index] && flat[index].type === "text") {
+    arm(flat[index], pageHoldMs);
+    startAutoScroll(pageHoldMs / speeds[speedIndex]);
   }
 }
 function goToDay(id) {
@@ -478,34 +513,45 @@ function setReading(value) {
   if (!item || !playing) return;
   if (reading) {
     clearTimeout(timer);
+    stopAutoScroll();
     if (item.type === "video") clip.pause();
     return;
   }
   if (item.type === "video") clip.play().catch(() => {});
-  else if (shown === index) arm(item);
+  else if (shown === index) {
+    if (item.type === "text") {
+      arm(item, pageHoldMs);
+      startAutoScroll(pageHoldMs / speeds[speedIndex]);
+    } else arm(item);
+  }
 }
 function preload(next) {
   const item = flat[next];
   if (item && item.type === "image") ahead.src = item.src;
 }
-function arm(item) {
+function arm(item, ms) {
   clearTimeout(timer);
-  const ms = (item.ms || 4600) / speeds[speedIndex];
-  timer = setTimeout(() => { if (playing && !reading && shown === index) go(index + 1); }, ms);
+  const wait = (ms || item.ms || 4600) / speeds[speedIndex];
+  timer = setTimeout(() => { if (playing && !reading && shown === index) go(index + 1); }, wait);
 }
 function showPage(item) {
   frame += 1;
+  stopAutoScroll();
   clip.pause();
   clip.classList.remove("on");
   document.body.classList.add("page");
   textBtn.classList.add("on");
   showBadge(null);
-  fitWriting();
+  preparePage();
   shown = index;
   preload(index + 1);
-  if (playing && !reading) arm(item);
+  if (playing && !reading) {
+    arm(item, pageHoldMs);
+    startAutoScroll(pageHoldMs / speeds[speedIndex]);
+  }
 }
 function showImage(item) {
+  stopAutoScroll();
   const token = ++frame;
   document.body.classList.remove("page");
   textBtn.classList.remove("on");
@@ -540,6 +586,7 @@ function showImage(item) {
 }
 
 function showVideo(item) {
+  stopAutoScroll();
   const token = ++frame;
   document.body.classList.remove("page");
   textBtn.classList.remove("on");
@@ -570,6 +617,7 @@ function showVideo(item) {
 
 function showEnd() {
   playing = false;
+  stopAutoScroll();
   clearTimeout(timer);
   clip.pause();
   showBadge(null);
@@ -620,6 +668,7 @@ function setPlaying(value) {
   clip.playbackRate = speeds[speedIndex];
   if (!playing) {
     clearTimeout(timer);
+    stopAutoScroll();
     clip.pause();
     return;
   }
@@ -631,7 +680,12 @@ function setPlaying(value) {
   if (!item) return;
   if (reading) return;
   if (item.type === "video") clip.play().catch(() => {});
-  else if (shown === index) arm(item);
+  else if (shown === index) {
+    if (item.type === "text") {
+      arm(item, pageHoldMs);
+      startAutoScroll(pageHoldMs / speeds[speedIndex]);
+    } else arm(item);
+  }
 }
 
 function bars(host, rows, klass) {
@@ -807,7 +861,12 @@ tempoBtn.addEventListener("click", () => {
   speedIndex = (speedIndex + 1) % speeds.length;
   tempoBtn.textContent = String(speeds[speedIndex]).replace(".", ",") + "×";
   clip.playbackRate = speeds[speedIndex];
-  if (playing && shown === index && flat[index] && flat[index].type !== "video") arm(flat[index]);
+  if (playing && shown === index && flat[index] && flat[index].type !== "video") {
+    if (flat[index].type === "text") {
+      arm(flat[index], pageHoldMs);
+      startAutoScroll(pageHoldMs / speeds[speedIndex]);
+    } else arm(flat[index]);
+  }
 });
 textBtn.addEventListener("click", () => {
   const item = flat[index];
@@ -824,7 +883,7 @@ textBtn.addEventListener("click", () => {
   if (textAt >= 0) go(textAt);
 });
 function changeRead(delta) {
-  readSize = Math.min(1.7, Math.max(0.9, Math.round((readSize + delta) * 100) / 100));
+  readSize = Math.min(2.2, Math.max(1.25, Math.round((readSize + delta) * 100) / 100));
   document.documentElement.style.setProperty("--read", readSize + "rem");
   localStorage.setItem("v2-read", String(readSize));
   fitWriting();
@@ -862,7 +921,7 @@ function poke() {
 document.addEventListener("mousemove", poke);
 document.addEventListener("touchstart", poke, { passive: true });
 
-fetch("story.json?v=11", { cache: "no-store" })
+fetch("story.json?v=12", { cache: "no-store" })
   .then((response) => response.json())
   .then((data) => {
     story = data;
