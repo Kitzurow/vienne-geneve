@@ -15,6 +15,11 @@
         },
         {
           "type": "image",
+          "src": "media/photos/IMG-20260604-WA0004.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "image",
           "src": "media/photos/IMG-20260604-WA0002.jpg",
           "ms": 4600,
           "label": "Michaelerplatz",
@@ -26,11 +31,6 @@
           "ms": 4600,
           "label": "Herrengasse",
           "note": "Le Café Central et le palais Pallavicini"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260604-WA0004.jpg",
-          "ms": 4600
         },
         {
           "type": "image",
