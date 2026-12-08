@@ -597,8 +597,9 @@ function go(nextIndex) {
   document.getElementById("journal-date").textContent = day.date;
   document.getElementById("journal-place").textContent = day.place;
   renderRoute(routeEl, day.id);
-  writingEl.textContent = day.text;
-  renderStats(day.ride);
+  writingEl.textContent = item.text || day.text;
+  if (item.text) statsEl.replaceChildren();
+  else renderStats(day.ride);
   if (entered) document.getElementById("journal").scrollTop = 0;
   countEl.textContent = item.type === "text" ? "Texte" : item.no + " / " + mediaTotal;
   scrub.value = String(index);
@@ -861,7 +862,7 @@ function poke() {
 document.addEventListener("mousemove", poke);
 document.addEventListener("touchstart", poke, { passive: true });
 
-fetch("story.json?v=5", { cache: "no-store" })
+fetch("story.json?v=6", { cache: "no-store" })
   .then((response) => response.json())
   .then((data) => {
     story = data;
@@ -869,6 +870,10 @@ fetch("story.json?v=5", { cache: "no-store" })
     data.days.forEach((day, dayIndex) => {
       flat.push({ type: "text", day: dayIndex, ms: textMs(day) });
       day.media.forEach((item) => {
+        if (item.type === "text") {
+          flat.push({ type: "text", day: dayIndex, text: item.text, ms: item.ms || textMs(item) });
+          return;
+        }
         mediaTotal += 1;
         flat.push({ ...item, day: dayIndex, no: mediaTotal });
       });
