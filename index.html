@@ -55,8 +55,14 @@
     padding: 2.5rem 1.4rem 2rem;
     background: #070707;
   }
-  body.page #journal { display: block; }
-  #journal .sheet { width: min(40rem, 100%); margin: 0 auto; }
+  body.page #journal {
+    display: flex; overflow: hidden;
+    padding: 1.15rem 1.5rem .85rem;
+  }
+  #journal .sheet {
+    width: min(54rem, 100%); margin: 0 auto;
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
+  }
   #journal-date {
     margin: 0;
     font-family: "Segoe UI", sans-serif; font-size: .72rem;
@@ -73,20 +79,31 @@
   #route button.past, #end .route button.past { color: rgba(244, 239, 230, .78); }
   #route button.now, #end .route button.now { color: var(--paper); }
   #stats {
-    margin: 0 0 .55rem;
+    display: flex; flex-wrap: wrap; gap: .35rem 1.5rem;
+    margin: .15rem 0 .85rem;
     font-family: "Segoe UI", sans-serif;
-    font-size: .84rem; letter-spacing: .03em;
   }
   #stats:empty { display: none; }
+  #stats b {
+    display: block; font-weight: normal; line-height: 1;
+    font-size: clamp(1.85rem, 3.4vw, 2.8rem);
+    font-variant-numeric: tabular-nums;
+  }
+  #stats span {
+    display: block; margin-top: .28rem;
+    font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
+  }
+  #stats .rest { margin: 0; font-size: 1.45rem; }
   #writing {
-    margin: 0;
-    font-size: var(--read); line-height: 1.48; white-space: pre-wrap;
+    margin: 0; flex: 1 1 auto; min-height: 0; overflow: auto;
+    font-size: var(--read); line-height: 1.42; white-space: pre-wrap;
   }
   #to-photos {
-    margin-top: 1.5rem; border: 1px solid var(--paper); color: var(--paper);
-    padding: .55rem .9rem;
-    font-family: "Segoe UI", sans-serif; font-size: .72rem;
-    letter-spacing: .14em; text-transform: uppercase;
+    margin-top: .75rem; align-self: flex-start;
+    border: 1px solid var(--line); color: var(--dim);
+    padding: .4rem .7rem;
+    font-family: "Segoe UI", sans-serif; font-size: .68rem;
+    letter-spacing: .12em; text-transform: uppercase;
   }
   #end {
     position: fixed; inset: 0; z-index: 6; display: none; overflow: auto;
@@ -331,15 +348,31 @@ function speedText(value) {
   const digits = text.includes(".") ? text.split(".")[1].length : 0;
   return fr(value, digits);
 }
-function rideLine(ride) {
-  if (!ride || ride.rest) return ride && ride.rest ? "Journée d’arrêt, au chalet." : "";
+function renderStats(ride) {
+  statsEl.replaceChildren();
+  if (!ride) return;
+  if (ride.rest) {
+    const note = document.createElement("p");
+    note.className = "rest";
+    note.textContent = "Journée d’arrêt, au chalet.";
+    statsEl.appendChild(note);
+    return;
+  }
   const bits = [];
-  if (ride.minutes) bits.push(hourText(ride.minutes));
-  if (ride.km) bits.push(fr(ride.km, 0) + " km");
-  if (ride.up) bits.push(fr(ride.up, 0) + " m +");
-  if (ride.down) bits.push(fr(ride.down, 0) + " m −");
-  if (ride.speed) bits.push(speedText(ride.speed) + " km/h");
-  return bits.join("  ·  ");
+  if (ride.minutes) bits.push([hourText(ride.minutes), "sur le vélo"]);
+  if (ride.km) bits.push([fr(ride.km, 0), "kilomètres"]);
+  if (ride.up) bits.push([fr(ride.up, 0), "mètres +"]);
+  if (ride.down) bits.push([fr(ride.down, 0), "mètres −"]);
+  if (ride.speed) bits.push([speedText(ride.speed), "km/h"]);
+  bits.forEach(([value, label]) => {
+    const fig = document.createElement("div");
+    const strong = document.createElement("b");
+    strong.textContent = value;
+    const span = document.createElement("span");
+    span.textContent = label;
+    fig.append(strong, span);
+    statsEl.appendChild(fig);
+  });
 }
 
 function setMusic(dayIndex) {
@@ -404,7 +437,24 @@ function renderRoute(host, currentId) {
 }
 function textMs(day) {
   const letters = (day.text || "").length;
-  return Math.min(52000, Math.max(12000, 8000 + letters * 32));
+  return Math.min(42000, Math.max(9000, 7000 + letters * 40));
+}
+function fitWriting() {
+  if (!document.body.classList.contains("page")) return;
+  let size = Math.min(Math.max(readSize, 1.08), 1.48);
+  let leading = 1.42;
+  const apply = () => {
+    writingEl.style.fontSize = size + "rem";
+    writingEl.style.lineHeight = String(leading);
+  };
+  apply();
+  let guard = 0;
+  while (writingEl.scrollHeight > writingEl.clientHeight + 2 && size > 0.64 && guard < 30) {
+    size = Math.round((size - 0.035) * 100) / 100;
+    leading = Math.max(1.24, Math.round((leading - 0.012) * 1000) / 1000);
+    apply();
+    guard += 1;
+  }
 }
 function goToDay(id) {
   if (!story) return;
@@ -448,6 +498,7 @@ function showPage(item) {
   document.body.classList.add("page");
   textBtn.classList.add("on");
   showBadge(null);
+  fitWriting();
   shown = index;
   preload(index + 1);
   if (playing && !reading) arm(item);
@@ -545,7 +596,7 @@ function go(nextIndex) {
   document.getElementById("journal-place").textContent = day.place;
   renderRoute(routeEl, day.id);
   writingEl.textContent = day.text;
-  statsEl.textContent = rideLine(day.ride);
+  renderStats(day.ride);
   if (entered) document.getElementById("journal").scrollTop = 0;
   countEl.textContent = item.type === "text" ? "Texte" : item.no + " / " + mediaTotal;
   scrub.value = String(index);
@@ -773,6 +824,7 @@ function changeRead(delta) {
   readSize = Math.min(1.7, Math.max(0.9, Math.round((readSize + delta) * 100) / 100));
   document.documentElement.style.setProperty("--read", readSize + "rem");
   localStorage.setItem("v2-read", String(readSize));
+  fitWriting();
 }
 document.getElementById("smaller").addEventListener("click", () => changeRead(-0.1));
 document.getElementById("larger").addEventListener("click", () => changeRead(0.1));
@@ -864,13 +916,7 @@ fetch("story.json?v=2", { cache: "no-store" })
     start.textContent = "Commencer";
   });
 
-function keepReading() {
-  const item = flat[index];
-  if (!document.body.classList.contains("page") || !item || item.type !== "text" || !playing) return;
-  arm(item);
-}
-journal.addEventListener("pointermove", keepReading);
-journal.addEventListener("scroll", keepReading, { passive: true });
+window.addEventListener("resize", () => fitWriting());
 document.getElementById("to-photos").addEventListener("click", () => {
   if (flat[index] && flat[index].type === "text") go(index + 1);
 });
