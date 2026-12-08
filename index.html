@@ -65,19 +65,19 @@
   }
   #journal-date {
     margin: 0;
-    font-family: "Segoe UI", sans-serif; font-size: .72rem;
-    letter-spacing: .16em; text-transform: uppercase; color: var(--dim);
+    font-family: "Segoe UI", sans-serif; font-size: 1.05rem;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--dim);
   }
-  #journal-place { margin: .25rem 0 .45rem; font-weight: normal; font-size: 1.7rem; }
+  #journal-place { margin: .2rem 0 .55rem; font-weight: normal; font-size: clamp(2.1rem, 4.2vw, 3rem); }
   #route, #end .route {
-    display: flex; flex-wrap: wrap; gap: .3rem .15rem; margin: 0 0 .85rem;
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .7rem; margin: 0 0 1rem;
   }
   #route button, #end .route button {
-    font-family: "Segoe UI", sans-serif; font-size: .68rem; letter-spacing: .03em;
-    color: rgba(244, 239, 230, .38); padding: .15rem .28rem;
+    font-family: "Segoe UI", sans-serif; font-size: 1.15rem; letter-spacing: .01em;
+    color: rgba(244, 239, 230, .38); padding: .05rem .05rem;
   }
   #route button.past, #end .route button.past { color: rgba(244, 239, 230, .78); }
-  #route button.now, #end .route button.now { color: var(--paper); }
+  #route button.now, #end .route button.now { color: var(--paper); font-size: 1.65rem; }
   #stats {
     display: flex; flex-wrap: wrap; gap: .35rem 1.5rem;
     margin: .15rem 0 .85rem;
@@ -218,7 +218,9 @@
     #end .figures, #end .pair { grid-template-columns: 1fr 1fr; }
     #bar { grid-template-columns: minmax(0, 1fr); }
     #bar-tools { justify-content: flex-start; padding-top: 0; }
-    #journal-place { font-size: 1.35rem; }
+    #journal-place { font-size: 1.85rem; }
+    #route button, #end .route button { font-size: 1rem; }
+    #route button.now, #end .route button.now { font-size: 1.35rem; }
   }
 </style>
 </head>
@@ -859,7 +861,7 @@ function poke() {
 document.addEventListener("mousemove", poke);
 document.addEventListener("touchstart", poke, { passive: true });
 
-fetch("story.json?v=4", { cache: "no-store" })
+fetch("story.json?v=5", { cache: "no-store" })
   .then((response) => response.json())
   .then((data) => {
     story = data;
