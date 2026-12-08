@@ -86,13 +86,6 @@
         },
         {
           "type": "image",
-          "src": "media/photos/IMG-20260604-WA0025.jpg",
-          "ms": 4600,
-          "label": "Josef Danhauser",
-          "note": "Scène de genre · Belvédère"
-        },
-        {
-          "type": "image",
           "src": "media/photos/IMG-20260604-WA0026.jpg",
           "ms": 4600
         },
@@ -121,27 +114,6 @@
           "ms": 4600,
           "label": "Jardins du Belvédère",
           "note": "Vus depuis le palais"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260604-WA0036.jpg",
-          "ms": 4600,
-          "label": "Ferdinand Hodler",
-          "note": "Belvédère"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260604-WA0037.jpg",
-          "ms": 4600,
-          "label": "Jacques-Louis David — Bonaparte au Grand-Saint-Bernard",
-          "note": "1801 · Belvédère"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260604-WA0038.jpg",
-          "ms": 4600,
-          "label": "Gustav Klimt — Frauenbildnis",
-          "note": "1893–1894 · Belvédère"
         }
       ]
     },
@@ -182,16 +154,6 @@
         },
         {
           "type": "video",
-          "src": "media/videos/20260605_120343.mp4",
-          "ms": 0
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_121333.mp4",
-          "ms": 0
-        },
-        {
-          "type": "video",
           "src": "media/videos/20260605_122422.mp4",
           "ms": 0
         }
@@ -228,11 +190,6 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260606-WA0004.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260606-WA0010.jpg",
           "ms": 4600
         },
         {
@@ -535,16 +492,6 @@
         },
         {
           "type": "video",
-          "src": "media/videos/20260613_112731.mp4",
-          "ms": 0
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260613-WA0003.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "video",
           "src": "media/videos/20260613_201616.mp4",
           "ms": 0
         },
@@ -707,11 +654,6 @@
         },
         {
           "type": "image",
-          "src": "media/photos/IMG-20260615-WA0007.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
           "src": "media/photos/IMG-20260615-WA0008.jpg",
           "ms": 4600
         },
@@ -773,11 +715,6 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260617-WA0005.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260617-WA0006.jpg",
           "ms": 4600
         },
         {
@@ -969,11 +906,6 @@
           "type": "image",
           "src": "media/photos/IMG-20260619-WA0007.jpg",
           "ms": 4600
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260619_103903.mp4",
-          "ms": 0
         }
       ],
       "ride": {
@@ -1013,11 +945,6 @@
         },
         {
           "type": "image",
-          "src": "media/photos/IMG-20260620-WA0004.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
           "src": "media/photos/IMG-20260620-WA0005.jpg",
           "ms": 4600
         },
@@ -1040,26 +967,6 @@
           "type": "image",
           "src": "media/photos/IMG-20260620-WA0009.jpg",
           "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260620-WA0010.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260620-WA0011.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260620-WA0025.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260620_164850.mp4",
-          "ms": 0
         },
         {
           "type": "video",
@@ -1123,17 +1030,7 @@
         },
         {
           "type": "image",
-          "src": "media/photos/IMG-20260621-WA0010.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
           "src": "media/photos/IMG-20260621-WA0011.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260621-WA0012.jpg",
           "ms": 4600
         },
         {
