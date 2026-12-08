@@ -1182,6 +1182,23 @@
       "media": [
         {
           "type": "image",
+          "src": "media/photos/IMG-20260624-WA0006.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "image",
+          "src": "media/photos/IMG-20260624-WA0007.jpg",
+          "ms": 4600
+        },
+        {
+          "type": "image",
+          "src": "media/photos/IMG-20260624-WA0008.jpg",
+          "ms": 4600,
+          "label": "Col de la Forclaz",
+          "note": "1 527 m, tour du Mont-Blanc"
+        },
+        {
+          "type": "image",
           "src": "media/photos/IMG-20260624-WA0000.jpg",
           "ms": 4600
         },
@@ -1211,23 +1228,6 @@
           "type": "image",
           "src": "media/photos/IMG-20260624-WA0005.jpg",
           "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260624-WA0006.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260624-WA0007.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260624-WA0008.jpg",
-          "ms": 4600,
-          "label": "Col de la Forclaz",
-          "note": "1 527 m, tour du Mont-Blanc"
         }
       ],
       "ride": {
