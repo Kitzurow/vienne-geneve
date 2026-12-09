@@ -165,11 +165,6 @@
           "ms": 4600,
           "label": "Schönbrunn",
           "note": "La cour d'honneur"
-        },
-        {
-          "type": "video",
-          "src": "media/videos/20260605_122422.mp4",
-          "ms": 0
         }
       ]
     },
@@ -263,7 +258,9 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260607-WA0007.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Südbahnhotel",
+          "note": "Au col du Semmering"
         },
         {
           "type": "image",
@@ -417,7 +414,7 @@
       "id": "20260611",
       "date": "Jour 8 · 11 juin",
       "place": "Trois degrés",
-      "text": "Bonjour. J’ai pu repartir ce matin : la pluie s’est arrêtée. En revanche, 3 degrés au réveil, et les sommets ont blanchi. J’ai dû mettre ma tenue d’hiver : jambières, manchettes, et trois épaisseurs sur le dos.\n\nLes rivières dévalent la pente, pleines, impressionnantes par leur grondement. La route, comme d’habitude, monte et descend : je passe d’une vallée à l’autre par un col. À un moment, la pente à 23 % m’a obligé à mettre pied à terre et à pousser le vélo.\n\nDe petits orages, l’après-midi, ont fini par écourter l’étape. Ce soir, je suis arrêté dans une ferme laitière. Ça sent bon le foin coupé. Au dîner, on va parler d’agrotourisme.",
+      "text": "Bonjour. J’ai pu repartir ce matin : la pluie s’est arrêtée. En revanche, 3 degrés au réveil, et les sommets ont blanchi. J’ai dû mettre ma tenue d’hiver : jambières, manchettes, et trois épaisseurs sur le dos.\n\nLes rivières dévalent la pente, impressionnantes par leur grondement. La route, comme d’habitude, monte et descend : je passe d’une vallée à l’autre par un col. À un moment, la pente à 23 % m’a obligé à mettre pied à terre et à pousser le vélo.\n\nDe petits orages, l’après-midi, ont fini par écourter l’étape. Ce soir, je suis arrêté dans une ferme laitière. Ça sent bon le foin coupé. Au dîner, on va parler d’agrotourisme.",
       "media": [
         {
           "type": "image",
@@ -442,12 +439,9 @@
         {
           "type": "image",
           "src": "media/photos/IMG-20260611-WA0009.jpg",
-          "ms": 4600
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260611-WA0010.jpg",
-          "ms": 4600
+          "ms": 4600,
+          "label": "Les Beatles à Obertauern",
+          "note": "Passage en 1965, station de ski du land de Salzbourg"
         },
         {
           "type": "image",
@@ -1044,11 +1038,6 @@
           "ms": 4600
         },
         {
-          "type": "text",
-          "ms": 42000,
-          "text": "Il y a un Rhin antérieur et un Rhin postérieur, sans compter d’autres affluents. Ils se rejoignent à Reichenau, juste en amont de Coire, et forment le Rhin alpin, qui traverse ensuite le lac de Constance. Tout comme le Rhône traverse le lac Léman.\n\nRhin et Rhône sont deux fleuves frères. Leurs sources sont toutes proches, dans le massif du Saint-Gothard : le lac de Toma, près de l’Oberalp, pour le Rhin, et le glacier du Rhône, à la Furka. Leurs noms se ressemblent. Ils viennent de vieux mots celtiques pour « ce qui coule », de la même famille que le grec rhein, « couler ». On retrouve cette racine dans « diarrhée ». « Rhinopharyngite », elle, vient d’un autre mot grec, rhis, qui veut dire « nez ».\n\nC’est ce massif qu’on appelle le château d’eau de l’Europe. Quatre cours d’eau y prennent leur source : le Rhin, le Rhône, la Reuss et le Tessin, affluent du Pô. L’Inn, affluent du Danube, naît un peu plus à l’est, au lac de Lunghin, près de Maloja."
-        },
-        {
           "type": "image",
           "src": "media/photos/IMG-20260621-WA0007.jpg",
           "ms": 4600
@@ -1223,11 +1212,6 @@
           "ms": 4600,
           "label": "Col des Montets",
           "note": "1 461 m, vers Chamonix"
-        },
-        {
-          "type": "image",
-          "src": "media/photos/IMG-20260624-WA0005.jpg",
-          "ms": 4600
         }
       ],
       "ride": {
